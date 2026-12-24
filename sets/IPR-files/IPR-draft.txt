@@ -1,0 +1,1123 @@
+﻿[CustomCards]
+	[
+		{
+			"name": "Plains",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Plains",
+			"collector_number": "75",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/0.png"
+			}
+		},
+		{
+			"name": "Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "76",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/1.png"
+			}
+		},
+		{
+			"name": "Swamp",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Swamp",
+			"collector_number": "79",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/2.png"
+			}
+		},
+		{
+			"name": "Forest",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Forest",
+			"collector_number": "83",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/3.png"
+			}
+		},
+		{
+			"name": "Mountain",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Mountain",
+			"collector_number": "81",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/4.png"
+			}
+		},
+		{
+			"name": "Twin Rivers Duelist",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Cat Warrior",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/5.png"
+			}
+		},
+		{
+			"name": "Spirit Protected Commoner",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Human Citizen",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/6.png"
+			}
+		},
+		{
+			"name": "Kerã Choruskeeper",
+			"rarity": "common",
+			"mana_cost": "{3}{W}",
+			"type": "Creature — Elf Bard",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/7.png"
+			}
+		},
+		{
+			"name": "Iron Veil Enforcers",
+			"rarity": "common",
+			"mana_cost": "{4}{W}",
+			"type": "Creature — Human Soldier",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/8.png"
+			}
+		},
+		{
+			"name": "Veiled Skywatcher",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Bird Warlock",
+			"collector_number": "16",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/9.png"
+			}
+		},
+		{
+			"name": "Inspiring Bard",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Azra Bard",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/10.png"
+			}
+		},
+		{
+			"name": "Province Curator",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Human Advisor",
+			"collector_number": "14",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/11.png"
+			}
+		},
+		{
+			"name": "Oral Storyteller",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Human Bard",
+			"collector_number": "13",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/12.png"
+			}
+		},
+		{
+			"name": "RaythKerã's Lurker",
+			"rarity": "common",
+			"mana_cost": "{3}{U}",
+			"type": "Creature — Merfolk Warrior",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/13.png"
+			}
+		},
+		{
+			"name": "LuminaraKerã of Starfall",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}",
+			"type": "Legendary Enchantment Creature — Spirit",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/14.png"
+			}
+		},
+		{
+			"name": "Gadgeteer Vandal",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Halfling Rogue",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/15.png"
+			}
+		},
+		{
+			"name": "Blue Winged Scalelord",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{U}{U}",
+			"type": "Creature — Dragon",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/16.png"
+			}
+		},
+		{
+			"name": "New Icarai Inspectors",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Vampire Inquisitor",
+			"collector_number": "18",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/17.png"
+			}
+		},
+		{
+			"name": "Wetlands Animist",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Human Shaman",
+			"collector_number": "24",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/18.png"
+			}
+		},
+		{
+			"name": "Occult Disciple",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Elf Warlock",
+			"collector_number": "21",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/19.png"
+			}
+		},
+		{
+			"name": "Smogline Recycler",
+			"rarity": "common",
+			"mana_cost": "{3}{B}",
+			"type": "Creature — Orc Artificer",
+			"collector_number": "23",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/20.png"
+			}
+		},
+		{
+			"name": "NoctiKerã of Night",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}",
+			"type": "Legendary Enchantment Creature — Spirit",
+			"collector_number": "20",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/21.png"
+			}
+		},
+		{
+			"name": "Sip from the Chalice",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}",
+			"type": "Sorcery",
+			"collector_number": "22",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/22.png"
+			}
+		},
+		{
+			"name": "Fiery Protector",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Enchantment Creature — Spirit",
+			"collector_number": "27",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/23.png"
+			}
+		},
+		{
+			"name": "Koçoi Gunslinger",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Creature — Human Mercenary",
+			"collector_number": "29",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/24.png"
+			}
+		},
+		{
+			"name": "Desert Hunter",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Human Mercenary",
+			"collector_number": "25",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/25.png"
+			}
+		},
+		{
+			"name": "Scrapyard Behemoth",
+			"rarity": "common",
+			"mana_cost": "{4}{R}{R}",
+			"type": "Artifact Creature — Beast",
+			"collector_number": "31",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/26.png"
+			}
+		},
+		{
+			"name": "FlorumKerã of Joy",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}",
+			"type": "Legendary Enchantment Creature — Spirit",
+			"collector_number": "28",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/27.png"
+			}
+		},
+		{
+			"name": "Detonation Workshop",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}",
+			"type": "Sorcery",
+			"collector_number": "26",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/28.png"
+			}
+		},
+		{
+			"name": "Soin",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Creature — Monkey",
+			"collector_number": "37",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/29.png"
+			}
+		},
+		{
+			"name": "Verdeal Welcomers",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Human Druid",
+			"collector_number": "39",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/30.png"
+			}
+		},
+		{
+			"name": "Spirit of Scaffold",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Enchantment Creature — Spirit",
+			"collector_number": "38",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/31.png"
+			}
+		},
+		{
+			"name": "Cactus Jaguar",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Plant Cat",
+			"collector_number": "32",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/32.png"
+			}
+		},
+		{
+			"name": "Wild Sucuri",
+			"rarity": "common",
+			"mana_cost": "{3}{G}",
+			"type": "Creature — Snake",
+			"collector_number": "40",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/33.png"
+			}
+		},
+		{
+			"name": "Relicwarden Nomad",
+			"rarity": "common",
+			"mana_cost": "{3}{G}",
+			"type": "Creature — Human Ranger",
+			"collector_number": "36",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/34.png"
+			}
+		},
+		{
+			"name": "CraaKerã of Forests",
+			"rarity": "rare",
+			"mana_cost": "{2}{G}",
+			"type": "Legendary Enchantment Creature — Spirit",
+			"collector_number": "33",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/35.png"
+			}
+		},
+		{
+			"name": "Lost Beasts",
+			"rarity": "rare",
+			"mana_cost": "{3}{G}{G}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "34",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/36.png"
+			}
+		},
+		{
+			"name": "Elias, Gersion Vandal",
+			"rarity": "rare",
+			"mana_cost": "{3}{R}{W}",
+			"type": "Legendary Creature — Elemental Rebel",
+			"collector_number": "44",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/37.png"
+			}
+		},
+		{
+			"name": "Fold Your Wings",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}{U}",
+			"type": "Instant",
+			"collector_number": "46",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/38.png"
+			}
+		},
+		{
+			"name": "Veiled Lockhunter",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}{B}",
+			"type": "Creature — Elf Inquisitor",
+			"collector_number": "59",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/39.png"
+			}
+		},
+		{
+			"name": "Notus Processor",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}{R}",
+			"type": "Artifact Creature — Construct",
+			"collector_number": "53",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/40.png"
+			}
+		},
+		{
+			"name": "Keeper of Iapeonara",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}{G}",
+			"type": "Enchantment Creature — Spirit",
+			"collector_number": "50",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/41.png"
+			}
+		},
+		{
+			"name": "Warden of Berséca",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}{W}",
+			"type": "Creature — Merfolk Warrior",
+			"collector_number": "61",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/42.png"
+			}
+		},
+		{
+			"name": "Corrupt Minister",
+			"rarity": "uncommon",
+			"mana_cost": "{W}{B}",
+			"type": "Creature — Vampire Noble",
+			"collector_number": "42",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/43.png"
+			}
+		},
+		{
+			"name": "Salt Warlock",
+			"rarity": "uncommon",
+			"mana_cost": "{B}{G}",
+			"type": "Creature — Human Warlock",
+			"collector_number": "54",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/44.png"
+			}
+		},
+		{
+			"name": "Kerã of Rivers Past",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}{U}",
+			"type": "Enchantment Creature — Spirit",
+			"collector_number": "51",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/45.png"
+			}
+		},
+		{
+			"name": "Umbral Harbinger",
+			"rarity": "uncommon",
+			"mana_cost": "{U}{R}",
+			"type": "Enchantment Creature — Spirit",
+			"collector_number": "58",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/46.png"
+			}
+		},
+		{
+			"name": "Well-Armed Insurgent",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}{W}",
+			"type": "Creature — Human Warrior",
+			"collector_number": "62",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/47.png"
+			}
+		},
+		{
+			"name": "Bards Muse",
+			"rarity": "uncommon",
+			"mana_cost": "{W}{U}",
+			"type": "Enchantment Creature — Spirit",
+			"collector_number": "41",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/48.png"
+			}
+		},
+		{
+			"name": "Cruel Aristocrat",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}{B}",
+			"type": "Creature — Human Noble",
+			"collector_number": "43",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/49.png"
+			}
+		},
+		{
+			"name": "Factory Overlooker",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}{R}",
+			"type": "Creature — Dwarf Artificer",
+			"collector_number": "45",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/50.png"
+			}
+		},
+		{
+			"name": "Harmonious Griffin",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{R}{G}",
+			"type": "Creature — Griffin",
+			"collector_number": "48",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/51.png"
+			}
+		},
+		{
+			"name": "Giant Capybara",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{G}{W}",
+			"type": "Creature — Capybara",
+			"collector_number": "47",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/52.png"
+			}
+		},
+		{
+			"name": "Herald of Finality",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}{B}",
+			"type": "Creature — Human Warlock",
+			"collector_number": "49",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/53.png"
+			}
+		},
+		{
+			"name": "Koçoi Necromancer",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}{G}",
+			"type": "Creature — Human Wizard",
+			"collector_number": "52",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/54.png"
+			}
+		},
+		{
+			"name": "Tablado Virtuoso",
+			"rarity": "uncommon",
+			"mana_cost": "{G}{U}",
+			"type": "Creature — Elf Bard",
+			"collector_number": "56",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/55.png"
+			}
+		},
+		{
+			"name": "Volatile Inventor",
+			"rarity": "uncommon",
+			"mana_cost": "{U}{R}",
+			"type": "Creature — Human Artificer",
+			"collector_number": "60",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/56.png"
+			}
+		},
+		{
+			"name": "Sunset Volleyist",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}{W}",
+			"type": "Creature — Human Archer",
+			"collector_number": "55",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/57.png"
+			}
+		},
+		{
+			"name": "KarKerã, Forgotten Trade",
+			"rarity": "mythic",
+			"mana_cost": "{6}",
+			"type": "Legendary Enchantment Creature — Spirit",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/58.png"
+			}
+		},
+		{
+			"name": "Têsa, The Scourge",
+			"rarity": "rare",
+			"mana_cost": "{1}{B}{G}",
+			"type": "Legendary Planeswalker — Têsa",
+			"collector_number": "57",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/59.png"
+			}
+		},
+		{
+			"name": "Spirit",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Enchantment Creature — Spirit",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/60.png"
+			}
+		},
+		{
+			"name": "Bloodfell Caves",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "63",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/61.png"
+			}
+		},
+		{
+			"name": "Blossoming Sands",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "64",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/62.png"
+			}
+		},
+		{
+			"name": "Dismal Backwater",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "65",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/63.png"
+			}
+		},
+		{
+			"name": "Jungle Hollow",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "66",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/64.png"
+			}
+		},
+		{
+			"name": "Rugged Highlands",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "67",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/65.png"
+			}
+		},
+		{
+			"name": "Scoured Barrens",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "68",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/66.png"
+			}
+		},
+		{
+			"name": "Swiftwater Cliffs",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "69",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/67.png"
+			}
+		},
+		{
+			"name": "Thornwood Falls",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "70",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/68.png"
+			}
+		},
+		{
+			"name": "Tranquil Cove",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "71",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/69.png"
+			}
+		},
+		{
+			"name": "Wind-Scarred Crag",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "73",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/70.png"
+			}
+		},
+		{
+			"name": "Veilbreak's Sanctuary",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "72",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/71.png"
+			}
+		},
+		{
+			"name": "Plains",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Plains",
+			"collector_number": "74",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/72.png"
+			}
+		},
+		{
+			"name": "Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "77",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/73.png"
+			}
+		},
+		{
+			"name": "Swamp",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Swamp",
+			"collector_number": "78",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/74.png"
+			}
+		},
+		{
+			"name": "Mountain",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Mountain",
+			"collector_number": "80",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/75.png"
+			}
+		},
+		{
+			"name": "Forest",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Forest",
+			"collector_number": "82",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/76.png"
+			}
+		},
+		{
+			"name": "Exorcise",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}",
+			"type": "Sorcery",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/77.png"
+			}
+		},
+		{
+			"name": "CordaKerã of Time",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}",
+			"type": "Legendary Enchantment Creature — Spirit",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/78.png"
+			}
+		},
+		{
+			"name": "New Icarai Overtaker",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{B}{B}",
+			"type": "Creature — Elf Inquisitor",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/79.png"
+			}
+		},
+		{
+			"name": "Composition",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Enchantment — Saga",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/80.png"
+			}
+		},
+		{
+			"name": "Notusian Quickworker",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{R}",
+			"type": "Creature — Human Artificer",
+			"collector_number": "30",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/81.png"
+			}
+		},
+		{
+			"name": "MariKerá's Blessing",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}",
+			"type": "Enchantment — Aura",
+			"collector_number": "35",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/82.png"
+			}
+		},
+		{
+			"name": "Crescendo Virtuoso",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Azra Bard",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/83.png"
+			}
+		},
+		{
+			"name": "Lord of Caves",
+			"rarity": "uncommon",
+			"mana_cost": "{X}{B}",
+			"type": "Enchantment Creature — Spirit",
+			"collector_number": "17",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/84.png"
+			}
+		},
+		{
+			"name": "Zombie",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Zombie",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/IPR-files/img/85.png"
+			}
+		}
+	]
+
+[rare(1)]
+	2 LuminaraKerã of Starfall
+	2 NoctiKerã of Night
+	2 FlorumKerã of Joy
+	2 CraaKerã of Forests
+	2 Lost Beasts
+	2 Elias, Gersion Vandal
+	1 KarKerã, Forgotten Trade
+	2 Têsa, The Scourge
+	2 CordaKerã of Time
+[uncommon(3)]
+	4 Gadgeteer Vandal
+	4 Blue Winged Scalelord
+	4 Sip from the Chalice
+	4 Detonation Workshop
+	4 Fold Your Wings
+	4 Veiled Lockhunter
+	4 Notus Processor
+	4 Keeper of Iapeonara
+	4 Warden of Berséca
+	4 Corrupt Minister
+	4 Salt Warlock
+	4 Kerã of Rivers Past
+	4 Umbral Harbinger
+	4 Well-Armed Insurgent
+	4 Bards Muse
+	4 Cruel Aristocrat
+	4 Factory Overlooker
+	4 Harmonious Griffin
+	4 Giant Capybara
+	4 Herald of Finality
+	4 Koçoi Necromancer
+	4 Tablado Virtuoso
+	4 Volatile Inventor
+	4 Sunset Volleyist
+	4 Exorcise
+	4 New Icarai Overtaker
+	4 Notusian Quickworker
+	4 MariKerá's Blessing
+	4 Crescendo Virtuoso
+	4 Lord of Caves
+[common(6)]
+	8 Twin Rivers Duelist
+	8 Spirit Protected Commoner
+	8 Kerã Choruskeeper
+	8 Iron Veil Enforcers
+	8 Veiled Skywatcher
+	8 Inspiring Bard
+	8 Province Curator
+	8 Oral Storyteller
+	8 RaythKerã's Lurker
+	8 New Icarai Inspectors
+	8 Wetlands Animist
+	8 Occult Disciple
+	8 Smogline Recycler
+	8 Fiery Protector
+	8 Koçoi Gunslinger
+	8 Desert Hunter
+	8 Scrapyard Behemoth
+	8 Soin
+	8 Verdeal Welcomers
+	8 Spirit of Scaffold
+	8 Cactus Jaguar
+	8 Wild Sucuri
+	8 Relicwarden Nomad
+	8 Bloodfell Caves
+	8 Blossoming Sands
+	8 Dismal Backwater
+	8 Jungle Hollow
+	8 Rugged Highlands
+	8 Scoured Barrens
+	8 Swiftwater Cliffs
+	8 Thornwood Falls
+	8 Tranquil Cove
+	8 Wind-Scarred Crag
+	8 Veilbreak's Sanctuary
+[common | masterpiece(1)]
+	8 Twin Rivers Duelist
+	8 Spirit Protected Commoner
+	8 Kerã Choruskeeper
+	8 Iron Veil Enforcers
+	8 Veiled Skywatcher
+	8 Inspiring Bard
+	8 Province Curator
+	8 Oral Storyteller
+	8 RaythKerã's Lurker
+	8 New Icarai Inspectors
+	8 Wetlands Animist
+	8 Occult Disciple
+	8 Smogline Recycler
+	8 Fiery Protector
+	8 Koçoi Gunslinger
+	8 Desert Hunter
+	8 Scrapyard Behemoth
+	8 Soin
+	8 Verdeal Welcomers
+	8 Spirit of Scaffold
+	8 Cactus Jaguar
+	8 Wild Sucuri
+	8 Relicwarden Nomad
+	8 Bloodfell Caves
+	8 Blossoming Sands
+	8 Dismal Backwater
+	8 Jungle Hollow
+	8 Rugged Highlands
+	8 Scoured Barrens
+	8 Swiftwater Cliffs
+	8 Thornwood Falls
+	8 Tranquil Cove
+	8 Wind-Scarred Crag
+	8 Veilbreak's Sanctuary
+[foil(1)]
+	12 Twin Rivers Duelist
+	12 Spirit Protected Commoner
+	12 Kerã Choruskeeper
+	12 Iron Veil Enforcers
+	12 Veiled Skywatcher
+	12 Inspiring Bard
+	12 Province Curator
+	12 Oral Storyteller
+	12 RaythKerã's Lurker
+	2 LuminaraKerã of Starfall
+	6 Gadgeteer Vandal
+	6 Blue Winged Scalelord
+	12 New Icarai Inspectors
+	12 Wetlands Animist
+	12 Occult Disciple
+	12 Smogline Recycler
+	2 NoctiKerã of Night
+	6 Sip from the Chalice
+	12 Fiery Protector
+	12 Koçoi Gunslinger
+	12 Desert Hunter
+	12 Scrapyard Behemoth
+	2 FlorumKerã of Joy
+	6 Detonation Workshop
+	12 Soin
+	12 Verdeal Welcomers
+	12 Spirit of Scaffold
+	12 Cactus Jaguar
+	12 Wild Sucuri
+	12 Relicwarden Nomad
+	2 CraaKerã of Forests
+	2 Lost Beasts
+	2 Elias, Gersion Vandal
+	6 Fold Your Wings
+	6 Veiled Lockhunter
+	6 Notus Processor
+	6 Keeper of Iapeonara
+	6 Warden of Berséca
+	6 Corrupt Minister
+	6 Salt Warlock
+	6 Kerã of Rivers Past
+	6 Umbral Harbinger
+	6 Well-Armed Insurgent
+	6 Bards Muse
+	6 Cruel Aristocrat
+	6 Factory Overlooker
+	6 Harmonious Griffin
+	6 Giant Capybara
+	6 Herald of Finality
+	6 Koçoi Necromancer
+	6 Tablado Virtuoso
+	6 Volatile Inventor
+	6 Sunset Volleyist
+	1 KarKerã, Forgotten Trade
+	2 Têsa, The Scourge
+	12 Bloodfell Caves
+	12 Blossoming Sands
+	12 Dismal Backwater
+	12 Jungle Hollow
+	12 Rugged Highlands
+	12 Scoured Barrens
+	12 Swiftwater Cliffs
+	12 Thornwood Falls
+	12 Tranquil Cove
+	12 Wind-Scarred Crag
+	12 Veilbreak's Sanctuary
+	6 Exorcise
+	2 CordaKerã of Time
+	6 New Icarai Overtaker
+	6 Notusian Quickworker
+	6 MariKerá's Blessing
+	6 Crescendo Virtuoso
+	6 Lord of Caves
+[wildcard(1)]
+	6 Twin Rivers Duelist
+	6 Spirit Protected Commoner
+	6 Kerã Choruskeeper
+	6 Iron Veil Enforcers
+	6 Veiled Skywatcher
+	6 Inspiring Bard
+	6 Province Curator
+	6 Oral Storyteller
+	6 RaythKerã's Lurker
+	7 LuminaraKerã of Starfall
+	15 Gadgeteer Vandal
+	15 Blue Winged Scalelord
+	6 New Icarai Inspectors
+	6 Wetlands Animist
+	6 Occult Disciple
+	6 Smogline Recycler
+	7 NoctiKerã of Night
+	15 Sip from the Chalice
+	6 Fiery Protector
+	6 Koçoi Gunslinger
+	6 Desert Hunter
+	6 Scrapyard Behemoth
+	7 FlorumKerã of Joy
+	15 Detonation Workshop
+	6 Soin
+	6 Verdeal Welcomers
+	6 Spirit of Scaffold
+	6 Cactus Jaguar
+	6 Wild Sucuri
+	6 Relicwarden Nomad
+	7 CraaKerã of Forests
+	7 Lost Beasts
+	7 Elias, Gersion Vandal
+	15 Fold Your Wings
+	15 Veiled Lockhunter
+	15 Notus Processor
+	15 Keeper of Iapeonara
+	15 Warden of Berséca
+	15 Corrupt Minister
+	15 Salt Warlock
+	15 Kerã of Rivers Past
+	15 Umbral Harbinger
+	15 Well-Armed Insurgent
+	15 Bards Muse
+	15 Cruel Aristocrat
+	15 Factory Overlooker
+	15 Harmonious Griffin
+	15 Giant Capybara
+	15 Herald of Finality
+	15 Koçoi Necromancer
+	15 Tablado Virtuoso
+	15 Volatile Inventor
+	15 Sunset Volleyist
+	4 KarKerã, Forgotten Trade
+	7 Têsa, The Scourge
+	6 Bloodfell Caves
+	6 Blossoming Sands
+	6 Dismal Backwater
+	6 Jungle Hollow
+	6 Rugged Highlands
+	6 Scoured Barrens
+	6 Swiftwater Cliffs
+	6 Thornwood Falls
+	6 Tranquil Cove
+	6 Wind-Scarred Crag
+	6 Veilbreak's Sanctuary
+	15 Exorcise
+	7 CordaKerã of Time
+	15 New Icarai Overtaker
+	15 Notusian Quickworker
+	15 MariKerá's Blessing
+	15 Crescendo Virtuoso
+	15 Lord of Caves

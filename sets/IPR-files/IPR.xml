@@ -1,0 +1,1499 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<cockatrice_carddatabase version='4'>
+	<sets>
+		<set>
+			<name>IPR</name>
+			<longname>Iapeonara: Sound of Revolution (new)</longname>
+			<settype>Custom</settype>
+			<releasedate>2026-12-24</releasedate>
+		</set>
+	</sets>
+	<cards>
+		<card>
+			<name>Plains</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/0.png" num="75">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Plains</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Island</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/1.png" num="76">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Island</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Swamp</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/2.png" num="79">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Swamp</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Forest</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/3.png" num="83">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Forest</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Mountain</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/4.png" num="81">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Mountain</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Twin Rivers Duelist</name>
+			<text>When this creature enters, put a +1/+1 counter on target creature.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/5.png" num="8">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Cat Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Spirit Protected Commoner</name>
+			<text>Ward {1} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {1}.)
+As long as its equipped, this creature gets +0/+2.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/6.png" num="7">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Kerã Choruskeeper</name>
+			<text>Vigilance
+When this creature enters, compose &quot;Create a 3/3 colorless Spirit enchantment creature token.&quot; (Create a colorless Saga enchantment with this effect at r{3}.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/7.png" num="6">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elf Bard</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Iron Veil Enforcers</name>
+			<text>Vigilance
+When this creature enters, you gain 3 life.
+Consecrate {5}{W}{W} (You may cast this card from your graveyard for its consecrate cost. If you do, it enters with a finality counter.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/8.png" num="5">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>4W</manacost>
+				<cmc>5</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Veiled Skywatcher</name>
+			<text>Flying
+Consecrate {2}{U} (You may cast this card from your graveyard for its consecrate cost. If you do, it enters with a finality counter.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/9.png" num="16">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Bird Warlock</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Inspiring Bard</name>
+			<text>Vigilance
+When this creature enters, compose &quot;Look at the top three cards of your library. Put one of them into your hand and the rest on the bottom of your library in any order.&quot; (Create a colorless Saga enchantment with this effect at r{3}.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/10.png" num="11">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Azra Bard</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Province Curator</name>
+			<text>When this creature enters, draw a card.
+Consecrate {3}{U} (You may cast this card from your graveyard for its consecrate cost. If you do, it enters with a finality counter.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/11.png" num="14">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Advisor</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Oral Storyteller</name>
+			<text>Whenever one or more lore counters are put on a Saga you control, tap up to one target creature and put a stun counter on it. This ability triggers only once each turn.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/12.png" num="13">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Bard</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>RaythKerã&apos;s Lurker</name>
+			<text>When this creature enters, surveil 1. Then if you control an enchantment, draw a card. (To surveil 1, look at the top card of your library. You may put it into your graveyard.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/13.png" num="15">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>LuminaraKerã of Starfall</name>
+			<text>When LuminaraKerã enters or attacks, draw a card, then discard a card.
+Delirium — If there are four or more card types among cards in your graveyard, LuminaraKerã gets +1/+1 and has flying.</text>
+			<set rarity="rare" picurl="https://claragemaclara.github.io/sets/IPR-files/img/14.png" num="12">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Enchantment Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Gadgeteer Vandal</name>
+			<text>Uprising — {1}{U}: Copy the next activated ability you activate this turn. You may choose new targets for the copy. (Activate only once each turn as a sorcery. It costs {0} if a nonland permanent you controlled left the battlefield this turn.)</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/15.png" num="10">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Halfling Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Blue Winged Scalelord</name>
+			<text>Flash (You may cast this spell any time you could cast an instant.)
+Flying
+When this creature enters, you may discard a card. If you do, counter target spell.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/16.png" num="9">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dragon</type>
+				<maintype>Creature</maintype>
+				<manacost>4UU</manacost>
+				<cmc>6</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>New Icarai Inspectors</name>
+			<text>Deathtouch
+When this creature enters, surveil 2. (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/17.png" num="18">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Vampire Inquisitor</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Wetlands Animist</name>
+			<text>When this creature enters, it communes. (Mill three cards, then you may return a land from among them to your hand. If you don&apos;t, put a +1/+1 counter on this creature.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/18.png" num="24">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Shaman</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Occult Disciple</name>
+			<text>When this creature enters, each opponent discards a card.
+Consecrate {4}{B} (You may cast this card from your graveyard for its consecrate cost. If you do, it enters with a finality counter.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/19.png" num="21">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elf Warlock</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Smogline Recycler</name>
+			<text>Menace
+Whenever this creature becomes tapped, you may sacrifice an artifact or creature you control. If you do, draw a card.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/20.png" num="23">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Orc Artificer</type>
+				<maintype>Creature</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>NoctiKerã of Night</name>
+			<text>Whenever NoctiKerã deals combat damage to a player, create a Food token. (It&apos;s an artifact with &quot;{2}, {T}, Sacrifice this token: You gain 3 life.&quot;)
+{B}, Exile two cards from your graveyard: Return NoctiKerã from your graveyard to your hand. Activate only if a nonland permanent you controlled left the battlefield this turn.</text>
+			<set rarity="rare" picurl="https://claragemaclara.github.io/sets/IPR-files/img/21.png" num="20">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Enchantment Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Sip from the Chalice</name>
+			<text>You draw two cards and lose 3 life.
+Compose &quot;Each opponent discards two cards.&quot; (Create a colorless Saga enchantment with this effect at r{3}.)</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/22.png" num="22">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Fiery Protector</name>
+			<text>{1}{R}: This creature gets +1/+0 and gains menace until end of turn. (This creature can&apos;t be blocked except by two or more creatures.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/23.png" num="27">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Koçoi Gunslinger</name>
+			<text>Menace
+Uprising — {2}{R}: This creature deals 2 damage to target opponent. (Activate only once each turn as a sorcery. It costs {0} if a nonland permanent you controlled left the battlefield this turn.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/24.png" num="29">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Mercenary</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Desert Hunter</name>
+			<text>Geared (When this creature enters, create an Equipment token with &quot;equipped creature gets +1/+1&quot; and equip {2} attached to it)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/25.png" num="25">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Mercenary</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Scrapyard Behemoth</name>
+			<text>Trample
+Whenever this or another artifact or creature leaves the battlefield for the first time each turn, you may discard a card. If you do, draw two cards.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/26.png" num="31">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>4RR</manacost>
+				<cmc>6</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>FlorumKerã of Joy</name>
+			<text>Flying, haste
+When FlorumKerã dies, compose &quot;This deals 2 damage to any target. You may return a card named FlorumKerã of Joy from your graveyard to the battlefield&quot; (Create a colorless Saga enchantment with this effect at r{3}.)</text>
+			<set rarity="rare" picurl="https://claragemaclara.github.io/sets/IPR-files/img/27.png" num="28">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Enchantment Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Detonation Workshop</name>
+			<text>Harmony — This spell deals 3 damage to target creature. Then if you control an artifact and an enchantment, create two 1/1 colorless Construct artifact creature tokens.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/28.png" num="26">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Soin</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/29.png" num="37">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Monkey</type>
+				<maintype>Creature</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Verdeal Welcomers</name>
+			<text>When this creature enters, it communes. (Mill three cards, then you may return a land from among them to your hand. If you don&apos;t, put a +1/+1 counter on this creature.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/30.png" num="39">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Druid</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Spirit of Scaffold</name>
+			<text>Reach
+When this creature dies, put a +1/+1 counter on target creature you control.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/31.png" num="38">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Cactus Jaguar</name>
+			<text>When this creature enters, if there&apos;s four or more permanent cards in your graveyard, you gain 2 life.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/32.png" num="32">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Plant Cat</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Wild Sucuri</name>
+			<text>Trample
+When this creature enters, put a +1/+1 counter on another target creature you control.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/33.png" num="40">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Snake</type>
+				<maintype>Creature</maintype>
+				<manacost>3G</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Relicwarden Nomad</name>
+			<text>Reach
+Harmony — As long as you control both an artifact and an enchantment, this creature gets +2/+2 and has trample.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/34.png" num="36">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Ranger</type>
+				<maintype>Creature</maintype>
+				<manacost>3G</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CraaKerã of Forests</name>
+			<text>Whenever CraaKerã attacks, you may have target creature you control commune. (Mill three cards, then you may return a land from among them to your hand. If you don&apos;t, put a +1/+1 counter on this creature.)
+Landfall — Whenever a land you control enters, put you choice of a trample, vigilance, or reach counter on target creature you control.</text>
+			<set rarity="rare" picurl="https://claragemaclara.github.io/sets/IPR-files/img/35.png" num="33">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Enchantment Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Lost Beasts</name>
+			<text>Trample
+This creature gets +1/+1 for each counter among permanents you control.
+{5}{G}{G}: Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)</text>
+			<set rarity="rare" picurl="https://claragemaclara.github.io/sets/IPR-files/img/36.png" num="34">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>3GG</manacost>
+				<cmc>5</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Elias, Gersion Vandal</name>
+			<text>Geared, geared (When this creature enters, create two Equipment tokens with &quot;equipped creature gets +1/+1&quot; and equip {2} attached to it)
+Whenever this creature attacks, if only equipped creatures are attacking and it&apos;s the first combat phase of the turn, untap each attacking creature. After this phase, there is an additional combat phase.</text>
+			<set rarity="rare" picurl="https://claragemaclara.github.io/sets/IPR-files/img/37.png" num="44">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Elemental Rebel</type>
+				<maintype>Creature</maintype>
+				<manacost>3RW</manacost>
+				<cmc>5</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Fold Your Wings</name>
+			<text>Put target creature on top of its owner&apos;s library.
+Compose &quot;Create two 1/1 white Bird creature tokens with flying.&quot; (Create a colorless Saga enchantment with this effect at r{3}.)</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/38.png" num="46">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1WU</manacost>
+				<cmc>3</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Veiled Lockhunter</name>
+			<text>Menace
+When this creature enters, surveil 1, then draw a card.
+Consecrate {4}{U}{B} (You may cast this card from your graveyard for its consecrate cost. If you do, it enters with a finality counter.)</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/39.png" num="59">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elf Inquisitor</type>
+				<maintype>Creature</maintype>
+				<manacost>2UB</manacost>
+				<cmc>4</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Notus Processor</name>
+			<text>When this creature enters, create two 1/1 colorless Construct artifact creature tokens.
+{2}, {T}, Sacrifice an artifact or creature: This creature deals 2 damage to each opponent and you gain 2 life.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/40.png" num="53">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>2BR</manacost>
+				<cmc>4</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Keeper of Iapeonara</name>
+			<text>{T}: Add {R}{G}. Spend this mana only to cast spells with noncreature types. (You can use this mana to cast enchantment and artifact creature spells.)</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/41.png" num="50">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>1RG</manacost>
+				<cmc>3</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Warden of Berséca</name>
+			<text>When this creature enters, it communes. (Mill three cards, then you may return a land from among them to your hand. If you don&apos;t, put a +1/+1 counter on this creature.)
+{3}, Exile a card from your graveyard on the bottom of your deck: Put a +1/+1 counter on another target creature you control. Activate only once each turn as a sorcery.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/42.png" num="61">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>2GW</manacost>
+				<cmc>4</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Corrupt Minister</name>
+			<text>When this creature enters, each opponent loses 1 life and you gain 1 life.
+Consecrate {1}{W}{B} (You may cast this card from your graveyard for its consecrate cost. If you do, it enters with a finality counter.)</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/43.png" num="42">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Vampire Noble</type>
+				<maintype>Creature</maintype>
+				<manacost>WB</manacost>
+				<cmc>2</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Salt Warlock</name>
+			<text>Menace
+When this creature enters or dies, another target creature you control communes. (Mill three cards, then you may return a land from among them to your hand. If you don&apos;t, put a +1/+1 counter on this creature.)</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/44.png" num="54">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Warlock</type>
+				<maintype>Creature</maintype>
+				<manacost>BG</manacost>
+				<cmc>2</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Kerã of Rivers Past</name>
+			<text>Flying
+When this creature enters, compose &quot;Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.&quot; (Create a colorless Saga enchantment with this effect at r{3}.)</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/45.png" num="51">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>1GU</manacost>
+				<cmc>3</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Umbral Harbinger</name>
+			<text>As an additional cost to cast this spell, return a permanent you control to its owner&apos;s hand.
+Flying</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/46.png" num="58">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>UR</manacost>
+				<cmc>2</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Well-Armed Insurgent</name>
+			<text>Geared (When this creature enters, create an Equipment token with &quot;equipped creature gets +1/+1&quot; and equip {2} attached to it)
+Double strike</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/47.png" num="62">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>1RW</manacost>
+				<cmc>3</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Bards Muse</name>
+			<text>Vigilance
+Sagas you control have &quot;r{2} — Draw a card.&quot;</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/48.png" num="41">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>WU</manacost>
+				<cmc>2</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Cruel Aristocrat</name>
+			<text>Menace
+Whenever one or more cards leave your graveyard for the first time each turn, each opponent loses 2 life and you gain 2 life.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/49.png" num="43">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Noble</type>
+				<maintype>Creature</maintype>
+				<manacost>1UB</manacost>
+				<cmc>3</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Factory Overlooker</name>
+			<text>Geared (When this creature enters, create an Equipment token with &quot;equipped creature gets +1/+1&quot; and equip {2} attached to it)
+Whenever one or more artifacts or creatures you control leave the battlefield, this creature deals 1 damage to each opponent and you gain 1 life.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/50.png" num="45">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dwarf Artificer</type>
+				<maintype>Creature</maintype>
+				<manacost>1BR</manacost>
+				<cmc>3</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Harmonious Griffin</name>
+			<text>Flying, trample
+Harmony — This spell costs {3} less to cast as long as you control an artifact and an enchantment.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/51.png" num="48">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Griffin</type>
+				<maintype>Creature</maintype>
+				<manacost>3RG</manacost>
+				<cmc>5</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Giant Capybara</name>
+			<text>Vigilance
+Each creature you control with power 4 or greater can&apos;t be blocked by more than one creature.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/52.png" num="47">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Capybara</type>
+				<maintype>Creature</maintype>
+				<manacost>3GW</manacost>
+				<cmc>5</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Herald of Finality</name>
+			<text>Lifelink
+Creatures you control with finality counters on them get +1/+1.
+Consecrate {3}{W}{B} (You may cast this card from your graveyard for its consecrate cost. If you do, it enters with a finality counter.)</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/53.png" num="49">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Warlock</type>
+				<maintype>Creature</maintype>
+				<manacost>1WB</manacost>
+				<cmc>3</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Koçoi Necromancer</name>
+			<text>Deathtouch
+{T}, Shuffle two cards from your graveyard into your library: Create a 2/2 black Zombie creature token. Activate only as a sorcery.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/54.png" num="52">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>2BG</manacost>
+				<cmc>4</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Tablado Virtuoso</name>
+			<text>Whenever an enchantment you control enters, put a +1/+1 counter on this creature. Then if this is the second time this ability has triggered this turn, draw a card.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/55.png" num="56">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elf Bard</type>
+				<maintype>Creature</maintype>
+				<manacost>GU</manacost>
+				<cmc>2</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>0/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Volatile Inventor</name>
+			<text>When this creature enters, create a 1/1 colorless Construct artifact creature token.
+Uprising — {1}{U}{R}: This creature deals 1 damage to each opponent and you draw a card. (Activate only once each turn as a sorcery. It costs {0} if a nonland permanent you controlled left the battlefield this turn.)</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/56.png" num="60">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Artificer</type>
+				<maintype>Creature</maintype>
+				<manacost>UR</manacost>
+				<cmc>2</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Sunset Volleyist</name>
+			<text>Equip abilities of equipment you control cost {1} less, to a minimum of {1}.
+Whenever one or more Equipment become attached to a creature you control, this creature deals 1 damage to each opponent and you gain 1 life.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/57.png" num="55">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Archer</type>
+				<maintype>Creature</maintype>
+				<manacost>2RW</manacost>
+				<cmc>4</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>KarKerã, Forgotten Trade</name>
+			<text>Vigilance
+When KarKerã enters, for each card type, search your library for a card of that type. If you find three or more cards this way, exile and shuffle them in a pile. It becomes your second library. (You may draw, mill, and search cards from it instead of your normal one. You still have one graveyard.)</text>
+			<set rarity="mythic" picurl="https://claragemaclara.github.io/sets/IPR-files/img/58.png" num="1">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Enchantment Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>6</manacost>
+				<cmc>6</cmc>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Têsa, The Scourge</name>
+			<text>Whenever a land you control deals combat damage to a player, they get that many poison counters. (A player with ten poison counters loses the game.)
+[+1]: Mill three cards, then you may return a land from among them to your hand. If you don&apos;t, put a loyalty counter on Têsa.
+[-X]: Earthbend X. (Target land you control becomes a 0/0 creature with haste that&apos;s still a land. Put X +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.)</text>
+			<set rarity="rare" picurl="https://claragemaclara.github.io/sets/IPR-files/img/59.png" num="57">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Planeswalker — Têsa</type>
+				<maintype>Planeswalker</maintype>
+				<manacost>1BG</manacost>
+				<cmc>3</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<loyalty>3</loyalty>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Spirit IPR</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/60.png" num="2">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Enchantment Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Bloodfell Caves</name>
+			<text>This land enters tapped. 
+When this land enters, you gain 1 life.
+{T}: Add {B} or {R}.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/61.png" num="63">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>BR</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Blossoming Sands</name>
+			<text>This land enters tapped. 
+When this land enters, you gain 1 life.
+{T}: Add {G} or {W}.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/62.png" num="64">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Dismal Backwater</name>
+			<text>This land enters tapped. 
+When this land enters, you gain 1 life.
+{T}: Add {U} or {B}.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/63.png" num="65">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>UB</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Jungle Hollow</name>
+			<text>This land enters tapped. 
+When this land enters, you gain 1 life.
+{T}: Add {B} or {G}.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/64.png" num="66">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>BG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Rugged Highlands</name>
+			<text>This land enters tapped. 
+When this land enters, you gain 1 life.
+{T}: Add {R} or {G}.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/65.png" num="67">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>RG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Scoured Barrens</name>
+			<text>This land enters tapped. 
+When this land enters, you gain 1 life.
+{T}: Add {W} or {B}.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/66.png" num="68">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WB</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Swiftwater Cliffs</name>
+			<text>This land enters tapped. 
+When this land enters, you gain 1 life.
+{T}: Add {U} or {R}.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/67.png" num="69">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>UR</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Thornwood Falls</name>
+			<text>This land enters tapped. 
+When this land enters, you gain 1 life.
+{T}: Add {G} or {U}.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/68.png" num="70">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>UG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Tranquil Cove</name>
+			<text>This land enters tapped. 
+When this land enters, you gain 1 life.
+{T}: Add {W} or {U}.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/69.png" num="71">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WU</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Wind-Scarred Crag</name>
+			<text>This land enters tapped. 
+When this land enters, you gain 1 life.
+{T}: Add {R} or {W}.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/70.png" num="73">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WR</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Veilbreak&apos;s Sanctuary</name>
+			<text>When this land enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+{T}: Add {C}.
+{1}, {T}: Add one mana of any color.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/71.png" num="72">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Plains</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/72.png" num="74">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Plains</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Island</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/73.png" num="77">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Island</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Swamp</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/74.png" num="78">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Swamp</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Mountain</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/75.png" num="80">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Mountain</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Forest</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/76.png" num="82">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Forest</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Exorcise</name>
+			<text>Exile target artifact, enchantment, or creature with power 4 or greater.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/77.png" num="4">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CordaKerã of Time</name>
+			<text>Whenever CordaKerã attacks, put a time counter on it. Then, you may pay {1}{W}. If you do, return target creature or enchantment card with mana value X or less from your graveyard to the battlefield, where X is the number of counters on CordaKerã.</text>
+			<set rarity="rare" picurl="https://claragemaclara.github.io/sets/IPR-files/img/78.png" num="2">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Enchantment Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>New Icarai Overtaker</name>
+			<text>When this creature enters, up to one target creature gets -2/-2 until end of turn.
+Consecrate {5}{B}{B} (You may cast this card from your graveyard for its consecrate cost. If you do, it enters with a finality counter.)</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/79.png" num="19">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elf Inquisitor</type>
+				<maintype>Creature</maintype>
+				<manacost>3BB</manacost>
+				<cmc>5</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Composition IPR</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/80.png" num="1">IPR</set>
+			<prop>
+				<layout>saga</layout>
+				<side>front</side>
+				<type>Token Enchantment — Saga</type>
+				<maintype>Enchantment</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Notusian Quickworker</name>
+			<text>{3}{R}: Create two 1/1 colorless Thopter artifact creature tokens with flying. Sacrifice it them the beginning of the next end step.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/81.png" num="30">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Artificer</type>
+				<maintype>Creature</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>MariKerá&apos;s Blessing</name>
+			<text>Enchant land
+When this Aura enters, create a Food token. (It&apos;s an artifact with &quot;{2}, {T}, Sacrifice this token: You gain 3 life.&quot;)
+Enchanted land has &quot;{T}: Add two mana in any combination of colors.&quot;</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/82.png" num="35">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Crescendo Virtuoso</name>
+			<text>Lifelink
+When this creature enters, compose &quot;Create a 2/1 red Bard creature token with haste.&quot; (Create a colorless Saga enchantment with this effect at r{3}.)
+{3}{W}: Put a +1/+1 counter on target Bard you control.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/83.png" num="3">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Azra Bard</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Lord of Caves</name>
+			<text>Menace
+This creature enters with X +1/+1 counters.
+When this creature enters, each player sacrifices two creatures unless they pay 4 life.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/IPR-files/img/84.png" num="17">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>XB</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>0/0</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Zombie IPR</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/IPR-files/img/85.png" num="3">IPR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Zombie</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+	</cards>
+</cockatrice_carddatabase>
