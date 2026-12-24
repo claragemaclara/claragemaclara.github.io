@@ -1,0 +1,2092 @@
+﻿[CustomCards]
+	[
+		{
+			"name": "Talesinger of the Archive",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Lizard Cleric",
+			"collector_number": "14",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/0.png"
+			}
+		},
+		{
+			"name": "Redacted Curator",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Spirit Advisor",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/1.png"
+			}
+		},
+		{
+			"name": "Warrior of the Sand Claws",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Lizard Warrior",
+			"collector_number": "17",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/2.png"
+			}
+		},
+		{
+			"name": "Character Growth",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Enchantment",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/3.png"
+			}
+		},
+		{
+			"name": "The Vagrant",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Sorcery — Chronicle",
+			"collector_number": "16",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/4.png"
+			}
+		},
+		{
+			"name": "Overseer of Sectors",
+			"rarity": "common",
+			"mana_cost": "{3}{W}",
+			"type": "Creature — Human Advisor",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/5.png"
+			}
+		},
+		{
+			"name": "Mentor Figure",
+			"rarity": "common",
+			"mana_cost": "{3}{W}",
+			"type": "Creature — Human Citizen",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/6.png"
+			}
+		},
+		{
+			"name": "Celestial Pagestrider",
+			"rarity": "common",
+			"mana_cost": "{4}{W}",
+			"type": "Creature — Human Scout Cleric",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/7.png"
+			}
+		},
+		{
+			"name": "Tamed Transport",
+			"rarity": "common",
+			"mana_cost": "{4}{W}{W}",
+			"type": "Creature — Beast",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/8.png"
+			}
+		},
+		{
+			"name": "Final Roar",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Sorcery — Chronicle",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/9.png"
+			}
+		},
+		{
+			"name": "Forceful Flashback",
+			"rarity": "common",
+			"mana_cost": "{W}{W}",
+			"type": "Enchantment",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/10.png"
+			}
+		},
+		{
+			"name": "Heroic Speech",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Instant",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/11.png"
+			}
+		},
+		{
+			"name": "Breaking Ties",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Sorcery — Chronicle",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/12.png"
+			}
+		},
+		{
+			"name": "Searchdeep Scout",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Human Scout",
+			"collector_number": "29",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/13.png"
+			}
+		},
+		{
+			"name": "Inspired Author",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Dwarf Advisor",
+			"collector_number": "25",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/14.png"
+			}
+		},
+		{
+			"name": "Woodwork Absorver",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Elemental Warlock",
+			"collector_number": "36",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/15.png"
+			}
+		},
+		{
+			"name": "Cosmeborn Spirit",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Spirit",
+			"collector_number": "21",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/16.png"
+			}
+		},
+		{
+			"name": "Geists of the Other",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Sorcery — Chronicle",
+			"collector_number": "24",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/17.png"
+			}
+		},
+		{
+			"name": "Promising Student",
+			"rarity": "common",
+			"mana_cost": "{3}{U}",
+			"type": "Creature — Elf Wizard",
+			"collector_number": "28",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/18.png"
+			}
+		},
+		{
+			"name": "Betray the Crown",
+			"rarity": "common",
+			"mana_cost": "{4}{U}",
+			"type": "Enchantment",
+			"collector_number": "18",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/19.png"
+			}
+		},
+		{
+			"name": "Watcher of Waning Light",
+			"rarity": "common",
+			"mana_cost": "{5}{U}",
+			"type": "Creature — Elf Archer Wizard",
+			"collector_number": "34",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/20.png"
+			}
+		},
+		{
+			"name": "Unknown Power",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Instant",
+			"collector_number": "32",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/21.png"
+			}
+		},
+		{
+			"name": "Mighty Sorcerer",
+			"rarity": "common",
+			"mana_cost": "{4}{U}{U}",
+			"type": "Creature — Human Wizard",
+			"collector_number": "27",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/22.png"
+			}
+		},
+		{
+			"name": "Case of the Vanished Ledger",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Sorcery — Chronicle",
+			"collector_number": "20",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/23.png"
+			}
+		},
+		{
+			"name": "Enter the Enigma",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Sorcery",
+			"collector_number": "23",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/24.png"
+			}
+		},
+		{
+			"name": "Merge into the Background",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Enchantment — Aura",
+			"collector_number": "26",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/25.png"
+			}
+		},
+		{
+			"name": "Dispel the Uninvited",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Instant — Chronicle",
+			"collector_number": "22",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/26.png"
+			}
+		},
+		{
+			"name": "Writer's Choice",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Instant",
+			"collector_number": "37",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/27.png"
+			}
+		},
+		{
+			"name": "Lovable Street Urchin",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Human Rogue",
+			"collector_number": "49",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/28.png"
+			}
+		},
+		{
+			"name": "Theka's Hallkeeper",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Human Wizard",
+			"collector_number": "54",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/29.png"
+			}
+		},
+		{
+			"name": "Tireless Reader",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Dragon Wizard",
+			"collector_number": "55",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/30.png"
+			}
+		},
+		{
+			"name": "Ink-Tethered Abomination",
+			"rarity": "common",
+			"mana_cost": "{3}{B}",
+			"type": "Artifact Creature — Horror Book",
+			"collector_number": "47",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/31.png"
+			}
+		},
+		{
+			"name": "Reworked Enigma",
+			"rarity": "common",
+			"mana_cost": "{3}{B}",
+			"type": "Creature — Shade",
+			"collector_number": "53",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/32.png"
+			}
+		},
+		{
+			"name": "Dark Lord Arrisen",
+			"rarity": "common",
+			"mana_cost": "{3}{B}{B}",
+			"type": "Creature — Zombie Wizard",
+			"collector_number": "43",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/33.png"
+			}
+		},
+		{
+			"name": "Knight of Eaglebone",
+			"rarity": "common",
+			"mana_cost": "{4}{B}{B}",
+			"type": "Creature — Human Spirit Knight",
+			"collector_number": "48",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/34.png"
+			}
+		},
+		{
+			"name": "Morbid Motivation",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Sorcery",
+			"collector_number": "50",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/35.png"
+			}
+		},
+		{
+			"name": "Back from the Dead",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "Instant",
+			"collector_number": "40",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/36.png"
+			}
+		},
+		{
+			"name": "Aggressive Negotiations",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Sorcery",
+			"collector_number": "38",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/37.png"
+			}
+		},
+		{
+			"name": "Blood Spilled",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Sorcery — Chronicle",
+			"collector_number": "42",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/38.png"
+			}
+		},
+		{
+			"name": "Final Vengeance",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "Sorcery",
+			"collector_number": "46",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/39.png"
+			}
+		},
+		{
+			"name": "Firebreathing blacksmith",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Lizard Artificer",
+			"collector_number": "67",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/40.png"
+			}
+		},
+		{
+			"name": "Pyromancy Prodigy",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Human Wizard",
+			"collector_number": "73",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/41.png"
+			}
+		},
+		{
+			"name": "Flame of Creation",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Creature — Elemental",
+			"collector_number": "68",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/42.png"
+			}
+		},
+		{
+			"name": "Impending General",
+			"rarity": "common",
+			"mana_cost": "{3}{R}",
+			"type": "Creature — Skeleton Knight Warlock",
+			"collector_number": "70",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/43.png"
+			}
+		},
+		{
+			"name": "Emberseer Archivist",
+			"rarity": "common",
+			"mana_cost": "{2}{R}{R}",
+			"type": "Creature — Azra Wizard",
+			"collector_number": "63",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/44.png"
+			}
+		},
+		{
+			"name": "Plot-Hardened Veteran",
+			"rarity": "common",
+			"mana_cost": "{4}{R}",
+			"type": "Creature — Human Soldier",
+			"collector_number": "72",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/45.png"
+			}
+		},
+		{
+			"name": "Inspired Brute",
+			"rarity": "common",
+			"mana_cost": "{5}{R}",
+			"type": "Creature — Troll Knight",
+			"collector_number": "71",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/46.png"
+			}
+		},
+		{
+			"name": "Fiery Errata",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Instant",
+			"collector_number": "65",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/47.png"
+			}
+		},
+		{
+			"name": "Final Act Flourish",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Instant",
+			"collector_number": "66",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/48.png"
+			}
+		},
+		{
+			"name": "Anger Within Silver",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Sorcery — Chronicle",
+			"collector_number": "60",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/49.png"
+			}
+		},
+		{
+			"name": "Fall from Grace",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Instant",
+			"collector_number": "64",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/50.png"
+			}
+		},
+		{
+			"name": "And the Stars Fell",
+			"rarity": "common",
+			"mana_cost": "{4}{R}",
+			"type": "Sorcery — Chronicle",
+			"collector_number": "59",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/51.png"
+			}
+		},
+		{
+			"name": "Footnote Viper",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Creature — Inkling Snake",
+			"collector_number": "79",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/52.png"
+			}
+		},
+		{
+			"name": "Momentum Stag",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Elemental Elk",
+			"collector_number": "83",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/53.png"
+			}
+		},
+		{
+			"name": "Inkbinder Archivist",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Elf Advisor Wizard",
+			"collector_number": "81",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/54.png"
+			}
+		},
+		{
+			"name": "Quillmane Littlekin",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Gnome Knight",
+			"collector_number": "87",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/55.png"
+			}
+		},
+		{
+			"name": "Archive Hound",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Dog",
+			"collector_number": "76",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/56.png"
+			}
+		},
+		{
+			"name": "Painted Monstrosity",
+			"rarity": "common",
+			"mana_cost": "{5}{G}",
+			"type": "Creature — Inkling Beast",
+			"collector_number": "85",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/57.png"
+			}
+		},
+		{
+			"name": "Protector Golem",
+			"rarity": "common",
+			"mana_cost": "{3}{G}",
+			"type": "Artifact Creature — Golem",
+			"collector_number": "86",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/58.png"
+			}
+		},
+		{
+			"name": "Villainous Artificer",
+			"rarity": "common",
+			"mana_cost": "{4}{G}",
+			"type": "Creature — Human Artificer",
+			"collector_number": "91",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/59.png"
+			}
+		},
+		{
+			"name": "The Herald Awakens",
+			"rarity": "common",
+			"mana_cost": "{4}{G}{G}",
+			"type": "Sorcery — Chronicle",
+			"collector_number": "80",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/60.png"
+			}
+		},
+		{
+			"name": "Ever-Growing Plant",
+			"rarity": "common",
+			"mana_cost": "{5}{G}{G}",
+			"type": "Creature — Plant",
+			"collector_number": "77",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/61.png"
+			}
+		},
+		{
+			"name": "Training Duel",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Enchantment — Aura",
+			"collector_number": "89",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/62.png"
+			}
+		},
+		{
+			"name": "Exagerated Overkill",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Instant",
+			"collector_number": "78",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/63.png"
+			}
+		},
+		{
+			"name": "Verse of Victory",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Instant",
+			"collector_number": "90",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/64.png"
+			}
+		},
+		{
+			"name": "Pagestrider's Wanderlust",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Sorcery",
+			"collector_number": "84",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/65.png"
+			}
+		},
+		{
+			"name": "The Journey Begins",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Instant — Chronicle",
+			"collector_number": "82",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/66.png"
+			}
+		},
+		{
+			"name": "Whitewake Leviathan",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{U}{U}",
+			"type": "Creature — Leviathan",
+			"collector_number": "35",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/67.png"
+			}
+		},
+		{
+			"name": "Tragic Backstory",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}{B}",
+			"type": "Sorcery",
+			"collector_number": "56",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/68.png"
+			}
+		},
+		{
+			"name": "A Song of Soaring Echoes",
+			"rarity": "rare",
+			"mana_cost": "{3}{U}",
+			"type": "Sorcery — Chronicle",
+			"collector_number": "30",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/69.png"
+			}
+		},
+		{
+			"name": "Brineheart Maw",
+			"rarity": "rare",
+			"mana_cost": "{3}{U}{U}",
+			"type": "Creature — Shark",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/70.png"
+			}
+		},
+		{
+			"name": "Warped Redacted",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Human Horror",
+			"collector_number": "33",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/71.png"
+			}
+		},
+		{
+			"name": "Telur Becomes Paradox",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}{U}",
+			"type": "Instant — Chronicle",
+			"collector_number": "31",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/72.png"
+			}
+		},
+		{
+			"name": "Death of the Author",
+			"rarity": "rare",
+			"mana_cost": "{4}{B}",
+			"type": "Instant",
+			"collector_number": "44",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/73.png"
+			}
+		},
+		{
+			"name": "Nyel'Xalhs, Forgotten God",
+			"rarity": "mythic",
+			"mana_cost": "{5}{B}{B}",
+			"type": "Legendary Creature — Elder Horror",
+			"collector_number": "51",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/74.png"
+			}
+		},
+		{
+			"name": "Void-Touched Parable",
+			"rarity": "rare",
+			"mana_cost": "{3}{B}",
+			"type": "Creature — Horror",
+			"collector_number": "57",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/75.png"
+			}
+		},
+		{
+			"name": "Posthumous Memoirs",
+			"rarity": "rare",
+			"mana_cost": "{1}{B}",
+			"type": "Instant — Chronicle",
+			"collector_number": "52",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/76.png"
+			}
+		},
+		{
+			"name": "The Scarlet Hoard",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}{R}{R}",
+			"type": "Sorcery — Chronicle",
+			"collector_number": "74",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/77.png"
+			}
+		},
+		{
+			"name": "Scriptform Entity",
+			"rarity": "rare",
+			"mana_cost": "{X}{G}{G}",
+			"type": "Creature — Inkling Elemental",
+			"collector_number": "88",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/78.png"
+			}
+		},
+		{
+			"name": "The Forgotten Verse",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}{B}",
+			"type": "Sorcery — Chronicle",
+			"collector_number": "101",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/79.png"
+			}
+		},
+		{
+			"name": "More than a Footnote",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}{R}",
+			"type": "Sorcery",
+			"collector_number": "106",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/80.png"
+			}
+		},
+		{
+			"name": "Chronicle Compiler",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}{G}",
+			"type": "Artifact Creature — Construct",
+			"collector_number": "94",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/81.png"
+			}
+		},
+		{
+			"name": "Literary Elemental",
+			"rarity": "uncommon",
+			"mana_cost": "{G}{W}",
+			"type": "Creature — Elemental",
+			"collector_number": "105",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/82.png"
+			}
+		},
+		{
+			"name": "Dramatic Storysinger",
+			"rarity": "uncommon",
+			"mana_cost": "{W}{B}",
+			"type": "Creature — Human Bard",
+			"collector_number": "98",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/83.png"
+			}
+		},
+		{
+			"name": "Io, Theka's Lorekeeper",
+			"rarity": "uncommon",
+			"mana_cost": "{U}{R}",
+			"type": "Legendary Artifact Creature — Construct",
+			"collector_number": "103",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/84.png"
+			}
+		},
+		{
+			"name": "Narrative Curator",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}{G}",
+			"type": "Creature — Human Wizard",
+			"collector_number": "107",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/85.png"
+			}
+		},
+		{
+			"name": "Excited Reader",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}{W}",
+			"type": "Creature — Halfling",
+			"collector_number": "99",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/86.png"
+			}
+		},
+		{
+			"name": "Story Illustrator",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}{U}",
+			"type": "Creature — Human Bard",
+			"collector_number": "110",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/87.png"
+			}
+		},
+		{
+			"name": "Prosa, Death in Red",
+			"rarity": "rare",
+			"mana_cost": "{1}{B}{R}",
+			"type": "Legendary Creature — Warlock",
+			"collector_number": "109",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/88.png"
+			}
+		},
+		{
+			"name": "Dr. Vandrunen",
+			"rarity": "rare",
+			"mana_cost": "{1}{B}{G}",
+			"type": "Legendary Creature — Human Scientist",
+			"collector_number": "96",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/89.png"
+			}
+		},
+		{
+			"name": "Forgotten Automaton",
+			"rarity": "common",
+			"mana_cost": "{2}",
+			"type": "Artifact Creature — Construct",
+			"collector_number": "118",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/90.png"
+			}
+		},
+		{
+			"name": "Librarium Construct",
+			"rarity": "common",
+			"mana_cost": "{3}",
+			"type": "Artifact Creature — Golem",
+			"collector_number": "120",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/91.png"
+			}
+		},
+		{
+			"name": "Chapter One",
+			"rarity": "common",
+			"mana_cost": "{3}",
+			"type": "Sorcery — Chronicle",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/92.png"
+			}
+		},
+		{
+			"name": "Wind-Scarred Crag",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "132",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/93.png"
+			}
+		},
+		{
+			"name": "Plaza of Heroes",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "126",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/94.png"
+			}
+		},
+		{
+			"name": "Abarin, Eternal Scribe",
+			"rarity": "rare",
+			"mana_cost": "{U}{R}{W}",
+			"type": "Legendary Creature — Human Wizard",
+			"collector_number": "92",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/95.png"
+			}
+		},
+		{
+			"name": "Telur, The Paradox",
+			"rarity": "mythic",
+			"mana_cost": "{2}{G}{U}{R}",
+			"type": "Legendary Planeswalker — Telur",
+			"collector_number": "112",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/96.png"
+			}
+		},
+		{
+			"name": "Vorr, Unwritten",
+			"rarity": "mythic",
+			"mana_cost": "{2}{B}{G}",
+			"type": "Legendary Planeswalker — Vorr",
+			"collector_number": "116",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/97.png"
+			}
+		},
+		{
+			"name": "Beneath the Skin",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Sorcery — Chronicle",
+			"collector_number": "41",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/98.png"
+			}
+		},
+		{
+			"name": "Heran, Tale Mourner",
+			"rarity": "uncommon",
+			"mana_cost": "{U}{B}",
+			"type": "Legendary Creature — Human Wizard",
+			"collector_number": "102",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/99.png"
+			}
+		},
+		{
+			"name": "Draal, The Pale Overlord",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}{R}",
+			"type": "Legendary Creature — Vampire Noble",
+			"collector_number": "97",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/100.png"
+			}
+		},
+		{
+			"name": "Nooris and Bearnabus",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{R}{G}",
+			"type": "Legendary Creature — Human Bear",
+			"collector_number": "108",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/101.png"
+			}
+		},
+		{
+			"name": "Vajo of Old Folklore",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}{W}",
+			"type": "Legendary Creature — Elf Druid",
+			"collector_number": "114",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/102.png"
+			}
+		},
+		{
+			"name": "Dorian, Cursed Aesthete",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}{B}",
+			"type": "Legendary Creature — Human Spirit",
+			"collector_number": "95",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/103.png"
+			}
+		},
+		{
+			"name": "Vandrunen's Monster",
+			"rarity": "uncommon",
+			"mana_cost": "{B}{G}",
+			"type": "Legendary Creature — Horror",
+			"collector_number": "115",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/104.png"
+			}
+		},
+		{
+			"name": "Katie, Fate Chosen",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}{W}",
+			"type": "Legendary Creature — Human Rogue",
+			"collector_number": "104",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/105.png"
+			}
+		},
+		{
+			"name": "Arfon Louis, Sapphire Shadow",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}{U}",
+			"type": "Legendary Creature — Human Rogue",
+			"collector_number": "93",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/106.png"
+			}
+		},
+		{
+			"name": "Cogwork Archivist",
+			"rarity": "common",
+			"mana_cost": "{6}",
+			"type": "Artifact Creature — Construct",
+			"collector_number": "117",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/107.png"
+			}
+		},
+		{
+			"name": "Head Cannon",
+			"rarity": "common",
+			"mana_cost": "{4}",
+			"type": "Artifact",
+			"collector_number": "119",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/108.png"
+			}
+		},
+		{
+			"name": "Spellwriter's Opus",
+			"rarity": "common",
+			"mana_cost": "{3}",
+			"type": "Artifact",
+			"collector_number": "121",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/109.png"
+			}
+		},
+		{
+			"name": "Charging Fighter",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Creature — Human Orc Warrior",
+			"collector_number": "62",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/110.png"
+			}
+		},
+		{
+			"name": "Destiny",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Legendary Enchantment — Aura",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/111.png"
+			}
+		},
+		{
+			"name": "Helpless Townsfolk",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Human Peasant",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/112.png"
+			}
+		},
+		{
+			"name": "Tale-Lost Reader",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Creature — Human",
+			"collector_number": "13",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/113.png"
+			}
+		},
+		{
+			"name": "Starlight Mythos",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}{R}",
+			"type": "Creature — Elemental Beast",
+			"collector_number": "75",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/114.png"
+			}
+		},
+		{
+			"name": "Frantic Scrabble",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Sorcery",
+			"collector_number": "69",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/115.png"
+			}
+		},
+		{
+			"name": "Worldblight Seeker",
+			"rarity": "rare",
+			"mana_cost": "{3}{B}",
+			"type": "Creature — Human Warlock",
+			"collector_number": "58",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/116.png"
+			}
+		},
+		{
+			"name": "Traveler Guide to the Stars",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}{R}",
+			"type": "Sorcery — Chronicle",
+			"collector_number": "113",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/117.png"
+			}
+		},
+		{
+			"name": "Fading Footsteps",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}{U}",
+			"type": "Sorcery — Chronicle",
+			"collector_number": "100",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/118.png"
+			}
+		},
+		{
+			"name": "Tavita, Tomebound",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}{U}",
+			"type": "Legendary Creature — Human Wizard",
+			"collector_number": "111",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/119.png"
+			}
+		},
+		{
+			"name": "Alien",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Alien",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/120.png"
+			}
+		},
+		{
+			"name": "Book",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact — Book",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/121.png"
+			}
+		},
+		{
+			"name": "Archivist of Fragments",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Human Advisor",
+			"collector_number": "39",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/122.png"
+			}
+		},
+		{
+			"name": "Fate-Crucible Hermit",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Human Warlock",
+			"collector_number": "45",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/123.png"
+			}
+		},
+		{
+			"name": "Inkling",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Inkling",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/124.png"
+			}
+		},
+		{
+			"name": "The Attack of the Little",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Sorcery — Chronicle",
+			"collector_number": "61",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/125.png"
+			}
+		},
+		{
+			"name": "Samurai",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Samurai",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/126.png"
+			}
+		},
+		{
+			"name": "Human",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Human",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/127.png"
+			}
+		},
+		{
+			"name": "Spirit",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Spirit",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/128.png"
+			}
+		},
+		{
+			"name": "Elemental",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Elemental",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/129.png"
+			}
+		},
+		{
+			"name": "Goblin",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Goblin",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/130.png"
+			}
+		},
+		{
+			"name": "Beast",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Beast",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/131.png"
+			}
+		},
+		{
+			"name": "Copy",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/132.png"
+			}
+		},
+		{
+			"name": "Redemption Arc",
+			"rarity": "special",
+			"mana_cost": "{2}{W}",
+			"type": "Enchantment — Aura",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/133.png"
+			}
+		},
+		{
+			"name": "Magus of the Library",
+			"rarity": "special",
+			"mana_cost": "{G}{G}",
+			"type": "Creature — Human Wizard",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/134.png"
+			}
+		},
+		{
+			"name": "Animate Library",
+			"rarity": "special",
+			"mana_cost": "{4}{U}{U}",
+			"type": "Enchantment — Aura",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/135.png"
+			}
+		},
+		{
+			"name": "The One Ring",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Legendary Artifact",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/136.png"
+			}
+		},
+		{
+			"name": "Second in Command",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Human Warrior",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/137.png"
+			}
+		},
+		{
+			"name": "Citizen",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Citizen",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/138.png"
+			}
+		},
+		{
+			"name": "Swamp",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Swamp",
+			"collector_number": "137",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/139.png"
+			}
+		},
+		{
+			"name": "Plains",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Plains",
+			"collector_number": "134",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/140.png"
+			}
+		},
+		{
+			"name": "Mountain",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Mountain",
+			"collector_number": "139",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/141.png"
+			}
+		},
+		{
+			"name": "Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "135",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/142.png"
+			}
+		},
+		{
+			"name": "Forest",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Forest",
+			"collector_number": "142",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/143.png"
+			}
+		},
+		{
+			"name": "Plains",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Plains",
+			"collector_number": "133",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/144.png"
+			}
+		},
+		{
+			"name": "Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "136",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/145.png"
+			}
+		},
+		{
+			"name": "Swamp",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Swamp",
+			"collector_number": "138",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/146.png"
+			}
+		},
+		{
+			"name": "Mountain",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Mountain",
+			"collector_number": "140",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/147.png"
+			}
+		},
+		{
+			"name": "Forest",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Forest",
+			"collector_number": "141",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/148.png"
+			}
+		},
+		{
+			"name": "Swiftwater Cliffs",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "129",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/149.png"
+			}
+		},
+		{
+			"name": "Thornwood Falls",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "130",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/150.png"
+			}
+		},
+		{
+			"name": "Scoured Barrens",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "128",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/151.png"
+			}
+		},
+		{
+			"name": "Rugged Highlands",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "127",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/152.png"
+			}
+		},
+		{
+			"name": "Jungle Hollow",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "125",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/153.png"
+			}
+		},
+		{
+			"name": "Dismal Backwater",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "124",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/154.png"
+			}
+		},
+		{
+			"name": "Bloodfell Caves",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "122",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/155.png"
+			}
+		},
+		{
+			"name": "Blossoming Sands",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "123",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/156.png"
+			}
+		},
+		{
+			"name": "Tranquil Cove",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "131",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/157.png"
+			}
+		},
+		{
+			"name": "D. Cross, The First Sentinel",
+			"rarity": "special",
+			"mana_cost": "{1}{W}{W}",
+			"type": "Legendary Creature — Human Soldier Hero",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://claragemaclara.github.io/sets/THK-files/img/158.png"
+			}
+		}
+	]
+
+[rare(1)]
+	2 A Song of Soaring Echoes
+	2 Brineheart Maw
+	2 Warped Redacted
+	2 Death of the Author
+	1 Nyel'Xalhs, Forgotten God
+	2 Void-Touched Parable
+	2 Posthumous Memoirs
+	2 The Scarlet Hoard
+	2 Scriptform Entity
+	2 Prosa, Death in Red
+	2 Dr. Vandrunen
+	2 Plaza of Heroes
+	2 Abarin, Eternal Scribe
+	1 Telur, The Paradox
+	1 Vorr, Unwritten
+	2 Worldblight Seeker
+	2 Second in Command
+[uncommon(3)]
+	4 Whitewake Leviathan
+	4 Tragic Backstory
+	4 Telur Becomes Paradox
+	4 The Forgotten Verse
+	4 More than a Footnote
+	4 Chronicle Compiler
+	4 Literary Elemental
+	4 Dramatic Storysinger
+	4 Io, Theka's Lorekeeper
+	4 Narrative Curator
+	4 Excited Reader
+	4 Story Illustrator
+	4 Heran, Tale Mourner
+	4 Draal, The Pale Overlord
+	4 Nooris and Bearnabus
+	4 Vajo of Old Folklore
+	4 Dorian, Cursed Aesthete
+	4 Vandrunen's Monster
+	4 Katie, Fate Chosen
+	4 Arfon Louis, Sapphire Shadow
+	4 Starlight Mythos
+	4 Traveler Guide to the Stars
+	4 Fading Footsteps
+	4 Tavita, Tomebound
+[common(6)]
+	8 Talesinger of the Archive
+	8 Redacted Curator
+	8 Warrior of the Sand Claws
+	8 Character Growth
+	8 The Vagrant
+	8 Overseer of Sectors
+	8 Mentor Figure
+	8 Celestial Pagestrider
+	8 Tamed Transport
+	8 Final Roar
+	8 Forceful Flashback
+	8 Heroic Speech
+	8 Breaking Ties
+	8 Searchdeep Scout
+	8 Inspired Author
+	8 Woodwork Absorver
+	8 Cosmeborn Spirit
+	8 Geists of the Other
+	8 Promising Student
+	8 Betray the Crown
+	8 Watcher of Waning Light
+	8 Unknown Power
+	8 Mighty Sorcerer
+	8 Case of the Vanished Ledger
+	8 Enter the Enigma
+	8 Merge into the Background
+	8 Dispel the Uninvited
+	8 Writer's Choice
+	8 Lovable Street Urchin
+	8 Theka's Hallkeeper
+	8 Tireless Reader
+	8 Ink-Tethered Abomination
+	8 Reworked Enigma
+	8 Dark Lord Arrisen
+	8 Knight of Eaglebone
+	8 Morbid Motivation
+	8 Back from the Dead
+	8 Aggressive Negotiations
+	8 Blood Spilled
+	8 Final Vengeance
+	8 Firebreathing blacksmith
+	8 Pyromancy Prodigy
+	8 Flame of Creation
+	8 Impending General
+	8 Emberseer Archivist
+	8 Plot-Hardened Veteran
+	8 Inspired Brute
+	8 Fiery Errata
+	8 Final Act Flourish
+	8 Anger Within Silver
+	8 Fall from Grace
+	8 And the Stars Fell
+	8 Footnote Viper
+	8 Momentum Stag
+	8 Inkbinder Archivist
+	8 Quillmane Littlekin
+	8 Archive Hound
+	8 Painted Monstrosity
+	8 Protector Golem
+	8 Villainous Artificer
+	8 The Herald Awakens
+	8 Ever-Growing Plant
+	8 Training Duel
+	8 Exagerated Overkill
+	8 Verse of Victory
+	8 Pagestrider's Wanderlust
+	8 The Journey Begins
+	8 Forgotten Automaton
+	8 Librarium Construct
+	8 Chapter One
+	8 Wind-Scarred Crag
+	8 Beneath the Skin
+	8 Cogwork Archivist
+	8 Head Cannon
+	8 Spellwriter's Opus
+	8 Charging Fighter
+	8 Helpless Townsfolk
+	8 Tale-Lost Reader
+	8 Frantic Scrabble
+	8 Archivist of Fragments
+	8 Fate-Crucible Hermit
+	8 The Attack of the Little
+	8 Swiftwater Cliffs
+	8 Thornwood Falls
+	8 Scoured Barrens
+	8 Rugged Highlands
+	8 Jungle Hollow
+	8 Dismal Backwater
+	8 Bloodfell Caves
+	8 Blossoming Sands
+	8 Tranquil Cove
+[common | masterpiece(1)]
+	8 Talesinger of the Archive
+	8 Redacted Curator
+	8 Warrior of the Sand Claws
+	8 Character Growth
+	8 The Vagrant
+	8 Overseer of Sectors
+	8 Mentor Figure
+	8 Celestial Pagestrider
+	8 Tamed Transport
+	8 Final Roar
+	8 Forceful Flashback
+	8 Heroic Speech
+	8 Breaking Ties
+	8 Searchdeep Scout
+	8 Inspired Author
+	8 Woodwork Absorver
+	8 Cosmeborn Spirit
+	8 Geists of the Other
+	8 Promising Student
+	8 Betray the Crown
+	8 Watcher of Waning Light
+	8 Unknown Power
+	8 Mighty Sorcerer
+	8 Case of the Vanished Ledger
+	8 Enter the Enigma
+	8 Merge into the Background
+	8 Dispel the Uninvited
+	8 Writer's Choice
+	8 Lovable Street Urchin
+	8 Theka's Hallkeeper
+	8 Tireless Reader
+	8 Ink-Tethered Abomination
+	8 Reworked Enigma
+	8 Dark Lord Arrisen
+	8 Knight of Eaglebone
+	8 Morbid Motivation
+	8 Back from the Dead
+	8 Aggressive Negotiations
+	8 Blood Spilled
+	8 Final Vengeance
+	8 Firebreathing blacksmith
+	8 Pyromancy Prodigy
+	8 Flame of Creation
+	8 Impending General
+	8 Emberseer Archivist
+	8 Plot-Hardened Veteran
+	8 Inspired Brute
+	8 Fiery Errata
+	8 Final Act Flourish
+	8 Anger Within Silver
+	8 Fall from Grace
+	8 And the Stars Fell
+	8 Footnote Viper
+	8 Momentum Stag
+	8 Inkbinder Archivist
+	8 Quillmane Littlekin
+	8 Archive Hound
+	8 Painted Monstrosity
+	8 Protector Golem
+	8 Villainous Artificer
+	8 The Herald Awakens
+	8 Ever-Growing Plant
+	8 Training Duel
+	8 Exagerated Overkill
+	8 Verse of Victory
+	8 Pagestrider's Wanderlust
+	8 The Journey Begins
+	8 Forgotten Automaton
+	8 Librarium Construct
+	8 Chapter One
+	8 Wind-Scarred Crag
+	8 Beneath the Skin
+	8 Cogwork Archivist
+	8 Head Cannon
+	8 Spellwriter's Opus
+	8 Charging Fighter
+	8 Helpless Townsfolk
+	8 Tale-Lost Reader
+	8 Frantic Scrabble
+	8 Archivist of Fragments
+	8 Fate-Crucible Hermit
+	8 The Attack of the Little
+	3 Redemption Arc
+	3 Magus of the Library
+	3 Animate Library
+	3 The One Ring
+	8 Swiftwater Cliffs
+	8 Thornwood Falls
+	8 Scoured Barrens
+	8 Rugged Highlands
+	8 Jungle Hollow
+	8 Dismal Backwater
+	8 Bloodfell Caves
+	8 Blossoming Sands
+	8 Tranquil Cove
+	3 D. Cross, The First Sentinel
+[foil(1)]
+	12 Talesinger of the Archive
+	12 Redacted Curator
+	12 Warrior of the Sand Claws
+	12 Character Growth
+	12 The Vagrant
+	12 Overseer of Sectors
+	12 Mentor Figure
+	12 Celestial Pagestrider
+	12 Tamed Transport
+	12 Final Roar
+	12 Forceful Flashback
+	12 Heroic Speech
+	12 Breaking Ties
+	12 Searchdeep Scout
+	12 Inspired Author
+	12 Woodwork Absorver
+	12 Cosmeborn Spirit
+	12 Geists of the Other
+	12 Promising Student
+	12 Betray the Crown
+	12 Watcher of Waning Light
+	12 Unknown Power
+	12 Mighty Sorcerer
+	12 Case of the Vanished Ledger
+	12 Enter the Enigma
+	12 Merge into the Background
+	12 Dispel the Uninvited
+	12 Writer's Choice
+	12 Lovable Street Urchin
+	12 Theka's Hallkeeper
+	12 Tireless Reader
+	12 Ink-Tethered Abomination
+	12 Reworked Enigma
+	12 Dark Lord Arrisen
+	12 Knight of Eaglebone
+	12 Morbid Motivation
+	12 Back from the Dead
+	12 Aggressive Negotiations
+	12 Blood Spilled
+	12 Final Vengeance
+	12 Firebreathing blacksmith
+	12 Pyromancy Prodigy
+	12 Flame of Creation
+	12 Impending General
+	12 Emberseer Archivist
+	12 Plot-Hardened Veteran
+	12 Inspired Brute
+	12 Fiery Errata
+	12 Final Act Flourish
+	12 Anger Within Silver
+	12 Fall from Grace
+	12 And the Stars Fell
+	12 Footnote Viper
+	12 Momentum Stag
+	12 Inkbinder Archivist
+	12 Quillmane Littlekin
+	12 Archive Hound
+	12 Painted Monstrosity
+	12 Protector Golem
+	12 Villainous Artificer
+	12 The Herald Awakens
+	12 Ever-Growing Plant
+	12 Training Duel
+	12 Exagerated Overkill
+	12 Verse of Victory
+	12 Pagestrider's Wanderlust
+	12 The Journey Begins
+	6 Whitewake Leviathan
+	6 Tragic Backstory
+	2 A Song of Soaring Echoes
+	2 Brineheart Maw
+	2 Warped Redacted
+	6 Telur Becomes Paradox
+	2 Death of the Author
+	1 Nyel'Xalhs, Forgotten God
+	2 Void-Touched Parable
+	2 Posthumous Memoirs
+	2 The Scarlet Hoard
+	2 Scriptform Entity
+	6 The Forgotten Verse
+	6 More than a Footnote
+	6 Chronicle Compiler
+	6 Literary Elemental
+	6 Dramatic Storysinger
+	6 Io, Theka's Lorekeeper
+	6 Narrative Curator
+	6 Excited Reader
+	6 Story Illustrator
+	2 Prosa, Death in Red
+	2 Dr. Vandrunen
+	12 Forgotten Automaton
+	12 Librarium Construct
+	12 Chapter One
+	12 Wind-Scarred Crag
+	2 Plaza of Heroes
+	2 Abarin, Eternal Scribe
+	1 Telur, The Paradox
+	1 Vorr, Unwritten
+	12 Beneath the Skin
+	6 Heran, Tale Mourner
+	6 Draal, The Pale Overlord
+	6 Nooris and Bearnabus
+	6 Vajo of Old Folklore
+	6 Dorian, Cursed Aesthete
+	6 Vandrunen's Monster
+	6 Katie, Fate Chosen
+	6 Arfon Louis, Sapphire Shadow
+	12 Cogwork Archivist
+	12 Head Cannon
+	12 Spellwriter's Opus
+	12 Charging Fighter
+	12 Helpless Townsfolk
+	12 Tale-Lost Reader
+	6 Starlight Mythos
+	12 Frantic Scrabble
+	2 Worldblight Seeker
+	6 Traveler Guide to the Stars
+	6 Fading Footsteps
+	6 Tavita, Tomebound
+	12 Archivist of Fragments
+	12 Fate-Crucible Hermit
+	12 The Attack of the Little
+	2 Second in Command
+	12 Swiftwater Cliffs
+	12 Thornwood Falls
+	12 Scoured Barrens
+	12 Rugged Highlands
+	12 Jungle Hollow
+	12 Dismal Backwater
+	12 Bloodfell Caves
+	12 Blossoming Sands
+	12 Tranquil Cove
+[wildcard(1)]
+	6 Talesinger of the Archive
+	6 Redacted Curator
+	6 Warrior of the Sand Claws
+	6 Character Growth
+	6 The Vagrant
+	6 Overseer of Sectors
+	6 Mentor Figure
+	6 Celestial Pagestrider
+	6 Tamed Transport
+	6 Final Roar
+	6 Forceful Flashback
+	6 Heroic Speech
+	6 Breaking Ties
+	6 Searchdeep Scout
+	6 Inspired Author
+	6 Woodwork Absorver
+	6 Cosmeborn Spirit
+	6 Geists of the Other
+	6 Promising Student
+	6 Betray the Crown
+	6 Watcher of Waning Light
+	6 Unknown Power
+	6 Mighty Sorcerer
+	6 Case of the Vanished Ledger
+	6 Enter the Enigma
+	6 Merge into the Background
+	6 Dispel the Uninvited
+	6 Writer's Choice
+	6 Lovable Street Urchin
+	6 Theka's Hallkeeper
+	6 Tireless Reader
+	6 Ink-Tethered Abomination
+	6 Reworked Enigma
+	6 Dark Lord Arrisen
+	6 Knight of Eaglebone
+	6 Morbid Motivation
+	6 Back from the Dead
+	6 Aggressive Negotiations
+	6 Blood Spilled
+	6 Final Vengeance
+	6 Firebreathing blacksmith
+	6 Pyromancy Prodigy
+	6 Flame of Creation
+	6 Impending General
+	6 Emberseer Archivist
+	6 Plot-Hardened Veteran
+	6 Inspired Brute
+	6 Fiery Errata
+	6 Final Act Flourish
+	6 Anger Within Silver
+	6 Fall from Grace
+	6 And the Stars Fell
+	6 Footnote Viper
+	6 Momentum Stag
+	6 Inkbinder Archivist
+	6 Quillmane Littlekin
+	6 Archive Hound
+	6 Painted Monstrosity
+	6 Protector Golem
+	6 Villainous Artificer
+	6 The Herald Awakens
+	6 Ever-Growing Plant
+	6 Training Duel
+	6 Exagerated Overkill
+	6 Verse of Victory
+	6 Pagestrider's Wanderlust
+	6 The Journey Begins
+	15 Whitewake Leviathan
+	15 Tragic Backstory
+	7 A Song of Soaring Echoes
+	7 Brineheart Maw
+	7 Warped Redacted
+	15 Telur Becomes Paradox
+	7 Death of the Author
+	4 Nyel'Xalhs, Forgotten God
+	7 Void-Touched Parable
+	7 Posthumous Memoirs
+	7 The Scarlet Hoard
+	7 Scriptform Entity
+	15 The Forgotten Verse
+	15 More than a Footnote
+	15 Chronicle Compiler
+	15 Literary Elemental
+	15 Dramatic Storysinger
+	15 Io, Theka's Lorekeeper
+	15 Narrative Curator
+	15 Excited Reader
+	15 Story Illustrator
+	7 Prosa, Death in Red
+	7 Dr. Vandrunen
+	6 Forgotten Automaton
+	6 Librarium Construct
+	6 Chapter One
+	6 Wind-Scarred Crag
+	7 Plaza of Heroes
+	7 Abarin, Eternal Scribe
+	4 Telur, The Paradox
+	4 Vorr, Unwritten
+	6 Beneath the Skin
+	15 Heran, Tale Mourner
+	15 Draal, The Pale Overlord
+	15 Nooris and Bearnabus
+	15 Vajo of Old Folklore
+	15 Dorian, Cursed Aesthete
+	15 Vandrunen's Monster
+	15 Katie, Fate Chosen
+	15 Arfon Louis, Sapphire Shadow
+	6 Cogwork Archivist
+	6 Head Cannon
+	6 Spellwriter's Opus
+	6 Charging Fighter
+	6 Helpless Townsfolk
+	6 Tale-Lost Reader
+	15 Starlight Mythos
+	6 Frantic Scrabble
+	7 Worldblight Seeker
+	15 Traveler Guide to the Stars
+	15 Fading Footsteps
+	15 Tavita, Tomebound
+	6 Archivist of Fragments
+	6 Fate-Crucible Hermit
+	6 The Attack of the Little
+	7 Second in Command
+	6 Swiftwater Cliffs
+	6 Thornwood Falls
+	6 Scoured Barrens
+	6 Rugged Highlands
+	6 Jungle Hollow
+	6 Dismal Backwater
+	6 Bloodfell Caves
+	6 Blossoming Sands
+	6 Tranquil Cove

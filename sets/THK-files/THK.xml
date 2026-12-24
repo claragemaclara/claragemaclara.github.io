@@ -1,0 +1,2755 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<cockatrice_carddatabase version='4'>
+	<sets>
+		<set>
+			<name>THK</name>
+			<longname>Theka&apos;s Last Chronicle</longname>
+			<settype>Custom</settype>
+			<releasedate>2026-12-24</releasedate>
+		</set>
+	</sets>
+	<cards>
+		<card>
+			<name>Talesinger of the Archive</name>
+			<text>Whenever an enchantment you control enters, this creature gains lifelink until end of turn.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/0.png" num="14">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Lizard Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Redacted Curator</name>
+			<text>Flash (You may cast this spell any time you could cast an instant.)
+When this creature enters, you may pay {2}. If you do, destroy target artifact or enchantment.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/1.png" num="11">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Spirit Advisor</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Warrior of the Sand Claws</name>
+			<text>When this creature enters, put a +1/+1 counter on your protagonist. If you don&apos;t have a protagonist, choose a protagonist. (Create a legendary Aura token named Destiny attached to target creature you control. Enchanted creature gets +1/+1 and is legendary.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/2.png" num="17">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Lizard Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Character Growth</name>
+			<text>When this enchantment enters, create a 1/1 white Human creature token, then put a +1/+1 counter on it for each enchantment you control.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/3.png" num="5">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>The Vagrant</name>
+			<text>(Exile this as it resolves with a note counter. As a sorcery, pay {4} and remove a note counter from up to three cards you own in exile to create a Saga with their effects as chapters in any order.)
+Create a 2/2 white Samurai creature token with vigilance.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/4.png" num="16">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery — Chronicle</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Overseer of Sectors</name>
+			<text>When this creature enters, you may return an instant or sorcery card you own in exile to your hand.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/5.png" num="10">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Advisor</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mentor Figure</name>
+			<text>When this creature enters, create a 1/1 white Human creature token. 
+When this creature dies, choose a protagonist. (Create a legendary Aura token named Destiny attached to target creature you control. Enchanted creature gets +1/+1 and is legendary.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/6.png" num="9">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Celestial Pagestrider</name>
+			<text>Vigilance
+When this creature enters, if you control a token, scry 2. (Look at the top two cards of your library, then put any number of them on the bottom and the rest on top in any order.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/7.png" num="4">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Scout Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>4W</manacost>
+				<cmc>5</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Tamed Transport</name>
+			<text>Flying
+When this creature enters, you gain 3 life.
+When this creature dies, create a Book token. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Exile the top card of your library. You may play that card until the end of your next turn.&quot;)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/8.png" num="15">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>4WW</manacost>
+				<cmc>6</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Final Roar</name>
+			<text>(Exile this as it resolves with a note counter. As a sorcery, pay {4} and remove a note counter from up to three cards you own in exile to create a Saga with their effects as chapters in any order.)
+Destroy target tapped creature an opponent controls.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/9.png" num="6">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery — Chronicle</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Forceful Flashback</name>
+			<text>When this enchantment enters, exile target creature or enchantment an opponent controls until this enchantment leaves the battlefield. If that permanent was modified, its controller creates a tapped 1/1 white Human creature token. (Equipment, Auras you control, and counters are modifications.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/10.png" num="7">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>WW</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Heroic Speech</name>
+			<text>Creatures you control get +1/+1 until end of turn. Legendary creatures you control also gain first strike until end of turn.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/11.png" num="8">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Breaking Ties</name>
+			<text>(Exile this as it resolves with a note counter. As a sorcery, pay {4} and remove a note counter from up to three cards you own in exile to create a Saga with their effects as chapters in any order.)
+Exile up to one target artifact or enchantment an opponent controls.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/12.png" num="3">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery — Chronicle</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Searchdeep Scout</name>
+			<text>Defender
+Whenever you cast an instant or sorcery spell or a chapter ability of a Saga you control triggers, this creature can attack this turn as though it didn&apos;t have defender.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/13.png" num="29">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Inspired Author</name>
+			<text>Vigilance
+{T}: Add {U}. Spend this mana only to cast noncreature spells or to activate abilities from cards you own in exile.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/14.png" num="25">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dwarf Advisor</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Woodwork Absorver</name>
+			<text>Menace
+Whenever an enchantment you control leaves the battlefield, put a +1/+1 counter on this creature.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/15.png" num="36">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elemental Warlock</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Cosmeborn Spirit</name>
+			<text>Flying
+When this creature enters, tap target creature an opponent controls and put a stun counter on it. (If a permanent with a stun counter would become untapped, remove one from it instead.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/16.png" num="21">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Geists of the Other</name>
+			<text>(Exile this as it resolves with a note counter. As a sorcery, pay {4} and remove a note counter from up to three cards you own in exile to create a Saga with their effects as chapters in any order.)
+Create two 1/1 blue Spirit creature tokens with flying.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/17.png" num="24">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery — Chronicle</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Promising Student</name>
+			<text>Whenever this creature deals combat damage to a player, create a tapped Book token. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Exile the top card of your library. You may play that card until the end of your next turn.&quot;)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/18.png" num="28">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elf Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Betray the Crown</name>
+			<text>When this enchantment enters, create a 3/3 white Knight creature token and draw a card.
+{1}, Sacrifice this enchantment: Put two +1/+1 counters on target creature you control. It can&apos;t be blocked until end of turn. Activate only as a sorcery.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/19.png" num="18">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>4U</manacost>
+				<cmc>5</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Watcher of Waning Light</name>
+			<text>Vigilance
+When this creature enters and whenever an enchantment you control leaves the battlefield, draw a card.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/20.png" num="34">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elf Archer Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>5U</manacost>
+				<cmc>6</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unknown Power</name>
+			<text>Target creature you control gains hexproof until end of turn. You may choose it as a protagonist. If you don&apos;t, it gets +1/+1 until end of turn. (Create a legendary Aura token named Destiny attached to it. Enchanted creature gets +1/+1 and is legendary.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/21.png" num="32">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Mighty Sorcerer</name>
+			<text>Flash, flying
+When this creature enters, return target spell to its owner&apos;s hand.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/22.png" num="27">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>4UU</manacost>
+				<cmc>6</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Case of the Vanished Ledger</name>
+			<text>(Exile this as it resolves with a note counter. As a sorcery, pay {4} and remove a note counter from up to three cards you own in exile to create a Saga with their effects as chapters in any order.)
+Draw a card.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/23.png" num="20">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery — Chronicle</type>
+				<maintype>Sorcery</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Enter the Enigma</name>
+			<text>Target creature can&apos;t be blocked this turn.
+Draw a card.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/24.png" num="23">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Merge into the Background</name>
+			<text>Enchant creature
+Enchanted creature loses all abilities and is a colorless Citizen creature with base power and toughness 1/1. (It loses all other colors, card types, and creature types.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/25.png" num="26">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Dispel the Uninvited</name>
+			<text>(Exile this as it resolves with a note counter. As a sorcery, pay {4} and remove a note counter from up to three cards you own in exile to create a Saga with their effects as chapters in any order.)
+Return up to one target creature to its owner&apos;s hand.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/26.png" num="22">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant — Chronicle</type>
+				<maintype>Instant</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Writer&apos;s Choice</name>
+			<text>Choose one —
+• Create two Book tokens. (They&apos;re artifacts with &quot;{1}, {T}, Sacrifice this token: Exile the top card of your library. You may play that card until the end of your next turn.&quot;)
+• Create a 1/1 colorless Citizen creature token.
+• Tap target creature an opponent controls and put a stun counter on it.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/27.png" num="37">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Lovable Street Urchin</name>
+			<text>When this creature enters, choose a protagonist. (Create a legendary Aura token named Destiny attached to target creature you control. Enchanted creature gets +1/+1 and is legendary.)
+Whenever your protagonist attacks alone, it gains menace until end of turn.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/28.png" num="49">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Theka&apos;s Hallkeeper</name>
+			<text>Menace
+When this creature dies, create a Book token. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Exile the top card of your library. You may play that card until the end of your next turn.&quot;)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/29.png" num="54">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Tireless Reader</name>
+			<text>Menace (This creature can&apos;t be blocked except by two or more creatures.)
+When this creature enters, put a +1/+1 counter on target creature you control.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/30.png" num="55">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dragon Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ink-Tethered Abomination</name>
+			<text>Whenever an enchantment you control leaves the battlefield, this creature gets +2/+0 and gains menace until end of turn.
+{1}, {T}, Sacrifice this creature: Exile the top card of your library. You may play that card until the end of your next turn.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/31.png" num="47">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Horror Book</type>
+				<maintype>Creature</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Reworked Enigma</name>
+			<text>As long as you control another modified creature, this creature gets +1/+0 and has flying. (Equipment, Auras you control, and counters are modifications.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/32.png" num="53">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Shade</type>
+				<maintype>Creature</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dark Lord Arrisen</name>
+			<text>Menace
+When this creature enters, if a permanent you control left the battlefield this turn, put a +1/+1 counter on it and up to one other target creature.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/33.png" num="43">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Zombie Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>3BB</manacost>
+				<cmc>5</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Knight of Eaglebone</name>
+			<text>Menace (This creature can&apos;t be blocked except by two or more creatures.)
+When this creature enters, you may discard a card. If you do, put two +1/+1 counters on it.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/34.png" num="48">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Spirit Knight</type>
+				<maintype>Creature</maintype>
+				<manacost>4BB</manacost>
+				<cmc>6</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Morbid Motivation</name>
+			<text>Target creature gets -3/-3 until end of turn.
+{1}{B}, Exile this card from your graveyard: Put a +1/+1 counter on target creature you control. Activate only as a sorcery.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/35.png" num="50">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Back from the Dead</name>
+			<text>Until end of turn, target creature you control gains &quot;When this creature dies, return it to the battlefield tapped under its owner&apos;s control, then choose it as your protagonist.&quot; (Create a legendary Aura token named Destiny attached to it. Enchanted creature gets +1/+1 and is legendary.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/36.png" num="40">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Aggressive Negotiations</name>
+			<text>Target opponent reveals their hand. You choose a nonland card from it and exile that card. Put a +1/+1 counter on up to one target creature you control.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/37.png" num="38">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Blood Spilled</name>
+			<text>(Exile this as it resolves with a note counter. As a sorcery, pay {4} and remove a note counter from up to three cards you own in exile to create a Saga with their effects as chapters in any order.)
+Target player sacrifices a creature of their choice. You lose 2 life.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/38.png" num="42">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery — Chronicle</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Final Vengeance</name>
+			<text>As an additional cost to cast this spell, sacrifice a creature or enchantment.
+Exile target creature.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/39.png" num="46">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Firebreathing blacksmith</name>
+			<text>Haste
+Whenever this creature or a legendary creature you control attacks, this creature deals 1 damage to each opponent.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/40.png" num="67">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Lizard Artificer</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Pyromancy Prodigy</name>
+			<text>Whenever you cast an instant or sorcery spell or a chapter ability of a Saga you control triggers, this creature gets +2/+0 until end of turn.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/41.png" num="73">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>0/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Flame of Creation</name>
+			<text>Menace
+When this creature enters, proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/42.png" num="68">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elemental</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Impending General</name>
+			<text>This creature has first strike during your turn.
+As long as you control an enchantment, this creature gets +1/+0.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/43.png" num="70">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Skeleton Knight Warlock</type>
+				<maintype>Creature</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Emberseer Archivist</name>
+			<text>Reach
+When this creature enters, exile the top card of your library. Until the end of your next turn, you may play that card.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/44.png" num="63">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Azra Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>2RR</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Plot-Hardened Veteran</name>
+			<text>Epitaph — Whenever one or more cards you own are put into exile from anywhere during your turn, choose a protagonist. If you already control a protagonist, it gets +1/+0 until end of turn instead. (To choose a protagonist, create a legendary Aura token named Destiny attached to target creature you control. Enchanted creature gets +1/+1 and is legendary.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/45.png" num="72">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>4R</manacost>
+				<cmc>5</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Inspired Brute</name>
+			<text>Trample
+Whenever this creature attacks, you tap a legendary creature you control. If you do, it gets +X/+0, where X is that creature&apos;s power.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/46.png" num="71">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Troll Knight</type>
+				<maintype>Creature</maintype>
+				<manacost>5R</manacost>
+				<cmc>6</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>5/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Fiery Errata</name>
+			<text>This spell deals 2 damage to any target.
+Epitaph — This spell deals 3 damage to any target instead if one or more cards you own were put into exile from anywhere this turn.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/47.png" num="65">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Final Act Flourish</name>
+			<text>Target creature you control gets +3/+0 until end of turn. If it&apos;s legendary, it gets +3/+2 instead and gains first strike until end of turn.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/48.png" num="66">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Anger Within Silver</name>
+			<text>(Exile this as it resolves with a note counter. As a sorcery, pay {4} and remove a note counter from up to three cards you own in exile to create a Saga with their effects as chapters in any order.)
+Choose one —
+• Destroy target artifact.
+• Exile the top card of your library. You may play it until the end of your next turn.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/49.png" num="60">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery — Chronicle</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Fall from Grace</name>
+			<text>This spell deals 4 damage to target creature. If that creature dies this way, its controller creates a 1/1 colorless Citizen creature token.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/50.png" num="64">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>And the Stars Fell</name>
+			<text>(Exile this as it resolves with a note counter. As a sorcery, pay {4} and remove a note counter from up to three cards you own in exile to create a Saga with their effects as chapters in any order.)
+This spell deals 6 damage to target creature.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/51.png" num="59">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery — Chronicle</type>
+				<maintype>Sorcery</maintype>
+				<manacost>4R</manacost>
+				<cmc>5</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Footnote Viper</name>
+			<text>Deathtouch</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/52.png" num="79">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Inkling Snake</type>
+				<maintype>Creature</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Momentum Stag</name>
+			<text>Trample
+Whenever this creature deals combat damage to a player, put a +1/+1 counter on target creature you control.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/53.png" num="83">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elemental Elk</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Inkbinder Archivist</name>
+			<text>When this creature enters, create a Book token. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Exile the top card of your library. You may play that card until the end of your next turn.&quot;)
+Whenever an enchantment you control enters, this creature gets +1/+1 until end of turn.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/54.png" num="81">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elf Advisor Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Quillmane Littlekin</name>
+			<text>Trample
+{3}{G}: Put a +1/+1 counter on this creature. Activate only once and only as a sorcery.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/55.png" num="87">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Gnome Knight</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Archive Hound</name>
+			<text>When this creature enters, choose a protagonist. (Create a legendary Aura token named Destiny attached to target creature you control. Enchanted creature gets +1/+1 and is legendary.)
+{1}{G}: Target legendary creature can&apos;t be blocked by creatures with power 2 or less this turn.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/56.png" num="76">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dog</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Painted Monstrosity</name>
+			<text>This spell costs {1} less to cast for each modification among creatures you control. (Equipment, Auras you control, and counters are modifications.)
+Vigilance, trample</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/57.png" num="85">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Inkling Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>5G</manacost>
+				<cmc>6</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Protector Golem</name>
+			<text>Whenever an enchantment you control enters, this creature gains trample until end of turn.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/58.png" num="86">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Golem</type>
+				<maintype>Creature</maintype>
+				<manacost>3G</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Villainous Artificer</name>
+			<text>Epitaph — When this creature enters, if one or more cards you own are put into exile from anywhere this turn, create a 1/1 colorless Citizen creature token.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/59.png" num="91">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Artificer</type>
+				<maintype>Creature</maintype>
+				<manacost>4G</manacost>
+				<cmc>5</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Herald Awakens</name>
+			<text>(Exile this as it resolves with a note counter. As a sorcery, pay {4} and remove a note counter from up to three cards you own in exile to create a Saga with their effects as chapters in any order.)
+Create a 4/4 green Beast creature token with trample.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/60.png" num="80">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery — Chronicle</type>
+				<maintype>Sorcery</maintype>
+				<manacost>4GG</manacost>
+				<cmc>6</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Ever-Growing Plant</name>
+			<text>Reach
+When this creature enters, put a +1/+1 counter on it for each card you own in exile.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/61.png" num="77">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Plant</type>
+				<maintype>Creature</maintype>
+				<manacost>5GG</manacost>
+				<cmc>7</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>5/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Training Duel</name>
+			<text>Enchant creature you control
+When this aura enters, enchanted creature fights target creature you don&apos;t control. (Each deals damage equal to its power to the other.)
+Enchanted creature gets +2/+1.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/62.png" num="89">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Exagerated Overkill</name>
+			<text>Target creature you control deals damage equal to its power to target creature you don&apos;t control. If its modified, excess damage is dealt to that creature&apos;s controller instead. (Equipment, Auras you control, and counters are modifications.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/63.png" num="78">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Verse of Victory</name>
+			<text>Target creature gets +3/+3 and gains trample until end of turn. If it deals combat damage to a player this turn, create a Treasure token. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Add one mana of any color.&quot;)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/64.png" num="90">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Pagestrider&apos;s Wanderlust</name>
+			<text>Search your library for a basic land card, put it onto the battlefield tapped, then shuffle. 
+Epitaph — If one or more cards you own were put into exile from anywhere this turn, search your library for a basic land card, reveal it, then put it in your hand.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/65.png" num="84">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>The Journey Begins</name>
+			<text>(Exile this as it resolves with a note counter. As a sorcery, pay {4} and remove a note counter from up to three cards you own in exile to create a Saga with their effects as chapters in any order.)
+Look at the top three cards of your library. You may reveal a creature card from among them and put it into your hand. Put the rest into your graveyard.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/66.png" num="82">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant — Chronicle</type>
+				<maintype>Instant</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Whitewake Leviathan</name>
+			<text>When this creature enters, you may exile a card from your hand. If you exile a creature card this way, tap up to two target creatures you don&apos;t control. Otherwise, tap a creature you don&apos;t control. For each creature tapped this way, put a stun counter on it.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/THK-files/img/67.png" num="35">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Leviathan</type>
+				<maintype>Creature</maintype>
+				<manacost>3UU</manacost>
+				<cmc>5</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Tragic Backstory</name>
+			<text>Kicker {3} (You may pay an additional {3} as you cast this spell.)
+Destroy target creature. If this spell was kicked, destroy up to two target creatures instead.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/THK-files/img/68.png" num="56">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1BB</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>A Song of Soaring Echoes</name>
+			<text>(Exile this as it resolves with a note counter. As a sorcery, pay {4} and remove a note counter from up to three cards you own in exile to create a Saga with their effects as chapters in any order.)
+Return up to two target nonland permanents to their owners hands. If this is the third chapter of a Saga, create a 3/3 blue Elemental creature token with flying.</text>
+			<set rarity="rare" picurl="https://claragemaclara.github.io/sets/THK-files/img/69.png" num="30">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery — Chronicle</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Brineheart Maw // Lurk in the Dark</name>
+			<text>When this creature enters, create a 1/1 blue Pilot creature token for each creature that died this turn.
+
+---
+
+Destroy target creature with power 2 or less. (Then exile this card. You may cast the creature later from exile.)</text>
+			<set rarity="rare" picurl="https://claragemaclara.github.io/sets/THK-files/img/70.png" num="19">THK</set>
+			<prop>
+				<layout>adventure</layout>
+				<side>front</side>
+				<type>Creature — Shark // Sorcery — Adventure</type>
+				<maintype>Creature</maintype>
+				<manacost>3UU // 2B</manacost>
+				<cmc>5</cmc>
+				<colors>U</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Warped Redacted</name>
+			<text>Flying
+When this creature enters or deals combat damage to a player, draw a card.
+Boast — {U}, Discard a card: Proliferate. Activate only as a sorcery. (Activate only if this creature attacked this turn and only once each turn.)</text>
+			<set rarity="rare" picurl="https://claragemaclara.github.io/sets/THK-files/img/71.png" num="33">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Telur Becomes Paradox</name>
+			<text>(Exile this as it resolves with a note counter. As a sorcery, pay {4} and remove a note counter from up to three cards you own in exile to create a Saga with their effects as chapters in any order.)
+Return target spell or nonland permanent you don&apos;t control to its owner&apos;s hand.
+Draw a card, then discard a card.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/THK-files/img/72.png" num="31">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant — Chronicle</type>
+				<maintype>Instant</maintype>
+				<manacost>1UU</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Death of the Author</name>
+			<text>Exile target creature, then put a narrative counter on it.
+Until the end of your next turn, you may play cards with narrative counters on them, and mana of any color can be spent to cast them.</text>
+			<set rarity="rare" picurl="https://claragemaclara.github.io/sets/THK-files/img/73.png" num="44">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>4B</manacost>
+				<cmc>5</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Nyel&apos;Xalhs, Forgotten God</name>
+			<text>As long as this card is not in your hand, it costs {1}{B}{B}.
+When Nyel&apos;Xalhs enters, sacrifice any number of nonland permanents. For each permanent sacrificed this way, target opponent loses 1 life and discards a card.</text>
+			<set rarity="mythic" picurl="https://claragemaclara.github.io/sets/THK-files/img/74.png" num="51">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Elder Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>5BB</manacost>
+				<cmc>7</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>7/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Void-Touched Parable</name>
+			<text>When this creature enters, exile target nonland permanent an opponent controls until this creature leaves the battlefield.
+At the beginning of your upkeep, sacrifice this creature unless you exile a card from your hand.
+Whenever a card is exiled, each player loses 1 life.</text>
+			<set rarity="rare" picurl="https://claragemaclara.github.io/sets/THK-files/img/75.png" num="57">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>5/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Posthumous Memoirs</name>
+			<text>(Exile this as it resolves with a note counter. As a sorcery, pay {4} and remove a note counter from up to three cards you own in exile to create a Saga with their effects as chapters in any order.)
+Target creature an opponent controls gets -2/-2. If this is the third chapter of a Saga, put two +1/+1 counters on target creature you control.</text>
+			<set rarity="rare" picurl="https://claragemaclara.github.io/sets/THK-files/img/76.png" num="52">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant — Chronicle</type>
+				<maintype>Instant</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>The Scarlet Hoard</name>
+			<text>(Exile this as it resolves with a note counter. As a sorcery, pay {4} and remove a note counter from up to three cards you own in exile to create a Saga with their effects as chapters in any order.)
+Create five tapped Treasure tokens. If this is the third chapter of a Saga, discard up to two cards, then draw that many.</text>
+			<set rarity="rare" picurl="https://claragemaclara.github.io/sets/THK-files/img/77.png" num="74">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery — Chronicle</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2RRR</manacost>
+				<cmc>5</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Scriptform Entity</name>
+			<text>When this creature enters, put X +1/+1 counters on another target creature you control.
+This creature&apos;s power is equal to the number of modifications among permanents you control and its toughness is equal to that number plus 1. (Equipment, Auras you control, and counters are modifications.)</text>
+			<set rarity="rare" picurl="https://claragemaclara.github.io/sets/THK-files/img/78.png" num="88">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Inkling Elemental</type>
+				<maintype>Creature</maintype>
+				<manacost>XGG</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>*/*+1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Forgotten Verse</name>
+			<text>(Exile this as it resolves with a note counter. As a sorcery, pay {4} and remove a note counter from up to three cards you own in exile to create a Saga with their effects as chapters in any order.)
+Target opponent mills three cards. Then you may cast exile an instant or sorcery card from their graveyard with a note counter.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/THK-files/img/79.png" num="101">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery — Chronicle</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1UB</manacost>
+				<cmc>3</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>More than a Footnote</name>
+			<text>Target creature you control deals damage equal to its power to any target. If it&apos;s legendary, create a Book token. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Exile the top card of your library. You may play that card until the end of your next turn.&quot;)</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/THK-files/img/80.png" num="106">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1BR</manacost>
+				<cmc>3</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Chronicle Compiler</name>
+			<text>Epitaph — Whenever one or more cards you own are put into exile from anywhere during your turn, create a tapped Treasure token. This ability triggers only once each turn. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Add one mana of any color.&quot;)</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/THK-files/img/81.png" num="94">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>1RG</manacost>
+				<cmc>3</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Literary Elemental</name>
+			<text>Trample, vigilance
+This creature&apos;s power is equal to the number of enchantments you control, and its toughness is equal to that number plus one.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/THK-files/img/82.png" num="105">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elemental</type>
+				<maintype>Creature</maintype>
+				<manacost>GW</manacost>
+				<cmc>2</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>*/*+1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dramatic Storysinger</name>
+			<text>Creatures you control with three or more modifications on them have vigilance and menace. (Equipment, Auras you control, and counters are modifications.)</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/THK-files/img/83.png" num="98">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Bard</type>
+				<maintype>Creature</maintype>
+				<manacost>WB</manacost>
+				<cmc>2</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Io, Theka&apos;s Lorekeeper</name>
+			<text>Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)
+Whenever a chapter ability of a Saga you control triggers, this creature deals 1 damage to each opponent and you scry 2.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/THK-files/img/84.png" num="103">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>UR</manacost>
+				<cmc>2</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Narrative Curator</name>
+			<text>Other modified creatures you control have deathtouch. (Equipment, Auras you control, and counters are modifications.)
+Whenever one or more other modified creatures you control attack, you may put a -1/-1 counter on this creature. If you do, draw a card. (+1/+1 counters and -1/-1 counters cancel each other out.)</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/THK-files/img/85.png" num="107">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>2BG</manacost>
+				<cmc>4</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Excited Reader</name>
+			<text>Your protagonist has +1/+1 during your turn.
+Whenever you choose a protagonist, put a +1/+1 counter on this creature and on that creature.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/THK-files/img/86.png" num="99">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Halfling</type>
+				<maintype>Creature</maintype>
+				<manacost>1RW</manacost>
+				<cmc>3</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Story Illustrator</name>
+			<text>Flash
+Whenever a creature you control deals combat damage to a player, scry 1, then draw a card.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/THK-files/img/87.png" num="110">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Bard</type>
+				<maintype>Creature</maintype>
+				<manacost>1GU</manacost>
+				<cmc>3</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Prosa, Death in Red</name>
+			<text>When Prosa enters, choose a protagonist. (Create a legendary Aura token named Destiny attached to target creature you control. Enchanted creature gets +1/+1 and is legendary.)
+Whenever Prosa or another legendary creature dies, each player loses life equal to the number of creature cards in their graveyard.</text>
+			<set rarity="rare" picurl="https://claragemaclara.github.io/sets/THK-files/img/88.png" num="109">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Warlock</type>
+				<maintype>Creature</maintype>
+				<manacost>1BR</manacost>
+				<cmc>3</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dr. Vandrunen</name>
+			<text>Other creatures you control have level up {2}. They have base power and toughness 6/6 at levels 3-4, and base power and toughness 8/8 at levels 5+. (They have &quot;{2}: Put a level counter on this. Level up only as a sorcery.&quot;)
+Each creature you control with two or more modifications has trample. The same is true for four or more and menace.</text>
+			<set rarity="rare" picurl="https://claragemaclara.github.io/sets/THK-files/img/89.png" num="96">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Scientist</type>
+				<maintype>Creature</maintype>
+				<manacost>1BG</manacost>
+				<cmc>3</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Forgotten Automaton</name>
+			<text>Epitaph — Whenever one or more cards you own are put into exile from anywhere, put a +1/+1 counter on this creature. This ability triggers only once each turn.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/90.png" num="118">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Librarium Construct</name>
+			<text>When this creature enters, if you control an enchantment, draw a card, then discard a card.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/91.png" num="120">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Golem</type>
+				<maintype>Creature</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Chapter One</name>
+			<text>(Exile this as it resolves with a note counter. As a sorcery, pay {4} and remove a note counter from up to three cards you own in exile to create a Saga with their effects as chapters in any order.)
+Search your library for a basic land card, reveal it, put it into your hand, then shuffle. You gain 2 life.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/92.png" num="1">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery — Chronicle</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Wind-Scarred Crag</name>
+			<text>This land enters tapped.
+When this land enters, you gain 1 life.
+{T}: Add {R} or {W}.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/93.png" num="132">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WR</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Plaza of Heroes</name>
+			<text>{T}: Add {C}.
+{T}: Add one mana of any color. Spend this mana only to cast a legendary spell.
+{T}: Add one mana of any color among legendary permanents you control.
+{3}, {T}, Exile this land: Target legendary creature gains hexproof and indestructible until end of turn.</text>
+			<set rarity="rare" picurl="https://claragemaclara.github.io/sets/THK-files/img/94.png" num="126">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Abarin, Eternal Scribe</name>
+			<text>Vigilance
+Whenever Abarin attacks or blocks, you may exile another target nonland permanent you control. At the beginning of your next upkeep, create a token that&apos;s a copy of that permanent.</text>
+			<set rarity="rare" picurl="https://claragemaclara.github.io/sets/THK-files/img/95.png" num="92">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>URW</manacost>
+				<cmc>3</cmc>
+				<colors>WUR</colors>
+				<coloridentity>WUR</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Telur, The Paradox</name>
+			<text>Whenever a triggered ability of another permanent you control triggers, you may pay {2}. If you do, copy that ability.
+[0]: Proliferate.
+[-3]: Create a copy of another target permanent you control, except it&apos;s a 2/2 green, blue, and red Inkling creature and it has flying.
+[-7]: Create a copy of each nonland permanent you control that triggered this turn. They aren&apos;t legendary.</text>
+			<set rarity="mythic" picurl="https://claragemaclara.github.io/sets/THK-files/img/96.png" num="112">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Planeswalker — Telur</type>
+				<maintype>Planeswalker</maintype>
+				<manacost>2GUR</manacost>
+				<cmc>5</cmc>
+				<colors>URG</colors>
+				<coloridentity>URG</coloridentity>
+				<loyalty>3</loyalty>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Vorr, Unwritten</name>
+			<text>When Vorr enters, create a colorless Equipment artifact token with &quot;Equipped permanent is a creature and gets +1/+1 for each counter on it.&quot; with equip planeswalker or creature {2}.
+[+1]: Put a +1/+1 counter on each of up to two other target creatures you control.
+[-4]: Create Xelca, a legendary 4/3 blue Demon Salamander creature token with flying.</text>
+			<set rarity="mythic" picurl="https://claragemaclara.github.io/sets/THK-files/img/97.png" num="116">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Planeswalker — Vorr</type>
+				<maintype>Planeswalker</maintype>
+				<manacost>2BG</manacost>
+				<cmc>4</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<loyalty>3</loyalty>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Beneath the Skin</name>
+			<text>(Exile this as it resolves with a note counter. As a sorcery, pay {4} and remove a note counter from up to three cards you own in exile to create a Saga with their effects as chapters in any order.)
+Create a 2/2 black Alien creature token.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/98.png" num="41">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery — Chronicle</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Heran, Tale Mourner</name>
+			<text>Whenever one or more enchantments you control leave the battlefield, choose one that hasn&apos;t been chosen this turn —
+• Each opponent loses 2 life and you gain 2 life.
+• Surveil 2.
+• Target creature you don&apos;t control gets -2/-2 until end of turn.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/THK-files/img/99.png" num="102">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>UB</manacost>
+				<cmc>2</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Draal, The Pale Overlord</name>
+			<text>When enters, choose a protagonist. (Create a legendary Aura token named Destiny attached to target creature you control. Enchanted creature gets +1/+1 and is legendary.)
+Whenever your protagonist attacks alone, Draal deals 2 damage to each opponent and you gain 2 life.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/THK-files/img/100.png" num="97">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Vampire Noble</type>
+				<maintype>Creature</maintype>
+				<manacost>1BR</manacost>
+				<cmc>3</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Nooris and Bearnabus</name>
+			<text>Trample
+When Nooris and Bearnabus enters, exile the top three cards of your library. Put one of them in your hand and the rest on the bottom in a random order. If you put a creature or land card in your hand this way, you may play an additional land this turn.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/THK-files/img/101.png" num="108">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Bear</type>
+				<maintype>Creature</maintype>
+				<manacost>4RG</manacost>
+				<cmc>6</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>5/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Vajo of Old Folklore</name>
+			<text>When Vajo enters, choose a protagonist. (Create a legendary Aura token named Destiny attached to target creature you control. Enchanted creature gets +1/+1 and is legendary.)
+Enchantment spells you cast cost {1} less to cast.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/THK-files/img/102.png" num="114">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Elf Druid</type>
+				<maintype>Creature</maintype>
+				<manacost>2GW</manacost>
+				<cmc>4</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dorian, Cursed Aesthete</name>
+			<text>Lifelink
+At the beginning of your end step, you may put a +1/+1 counter on target creature you control. If you do, you lose 1 life.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/THK-files/img/103.png" num="95">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>1WB</manacost>
+				<cmc>3</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Vandrunen&apos;s Monster</name>
+			<text>Vandrunen&apos;s Monster can&apos;t attack unless it has two or more modifications. (Equipment, Auras you control, and counters are modifications.)
+{2}{B}{G}, Exile a creature card from your graveyard: Return Vandrunen&apos;s Monster from your graveyard to the battlefield tapped with a +1/+1 counter on it.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/THK-files/img/104.png" num="115">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>BG</manacost>
+				<cmc>2</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Katie, Fate Chosen</name>
+			<text>When Katie enters, choose a protagonist. (Create a legendary Aura token named Destiny attached to target creature you control. Enchanted creature gets +1/+1 and is legendary.)
+Whenever your protagonist attacks, it gets +1/+2 and gains first strike until end of turn.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/THK-files/img/105.png" num="104">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>2RW</manacost>
+				<cmc>4</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Arfon Louis, Sapphire Shadow</name>
+			<text>As long as you control three or more nonland permanents, Arfon Louis can&apos;t be blocked.
+{2}{G}{U}: Arfon Louis gets +1/+0 until end of turn. Create a Treasure token. Activate only as a sorcery. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Add one mana of any color.&quot;)</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/THK-files/img/106.png" num="93">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>1GU</manacost>
+				<cmc>3</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Cogwork Archivist</name>
+			<text>Reach
+{2}, {T}: Put target card from a graveyard on the bottom of its owner&apos;s library.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/107.png" num="117">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>6</manacost>
+				<cmc>6</cmc>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Head Cannon</name>
+			<text>This artifact enters tapped unless you control a legendary creature.
+{2}, {T}, Sacrifice this artifact: This artifact deals 7 damage to target creature.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/108.png" num="119">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>4</manacost>
+				<cmc>4</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Spellwriter&apos;s Opus</name>
+			<text>{T}: Add one mana of any color.
+{2}, Sacrifice this artifact: Transcribe. (Exile the top three cards of your library. Put one of them in your hand and the rest on the bottom in a random order.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/109.png" num="121">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Charging Fighter</name>
+			<text>Whenever this creature attacks, choose a protagonist. (Create a legendary Aura token named Destiny attached to target creature you control. Enchanted creature gets +1/+1 and is legendary.)
+Your protagonist gets +1/+0 as long as its attacking.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/110.png" num="62">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Orc Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Destiny THK</name>
+			<text>Enchant creature
+Enchanted creature gets +1/+1 and is legendary</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/111.png" num="3">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Legendary Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Helpless Townsfolk</name>
+			<text>When this creature enters, put a +1/+1 or a vigilance counter on target creature.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/112.png" num="2">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Peasant</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Tale-Lost Reader</name>
+			<text>When this creature enters, create a Book token. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Exile the top card of your library. You may play that card until the end of your next turn.&quot;)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/113.png" num="13">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human</type>
+				<maintype>Creature</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Starlight Mythos</name>
+			<text>When this creature enters, you may exile a card from your hand. If you do, draw a card.
+Epitaph — Whenever one or more cards you own are put into exile from anywhere during your turn, put a +1/+1 counter on this creature. This ability triggers only once each turn.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/THK-files/img/114.png" num="75">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elemental Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>1RR</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Frantic Scrabble</name>
+			<text>As an additional cost to cast this spell, discard a card.
+Create a Book token, then draw a card. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Exile the top card of your library. You may play that card until the end of your next turn.&quot;)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/115.png" num="69">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Worldblight Seeker</name>
+			<text>{4}, {T}, Sacrifice a creature: Discover 3. (Exile cards from the top of your library until you exile a nonland card with mana value 3 or less. Cast it without paying its mana cost or put it into your hand. Put the rest on the bottom in a random order.)</text>
+			<set rarity="rare" picurl="https://claragemaclara.github.io/sets/THK-files/img/116.png" num="58">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Warlock</type>
+				<maintype>Creature</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Traveler Guide to the Stars</name>
+			<text>(Exile this as it resolves with a note counter. As a sorcery, pay {4} and remove a note counter from up to three cards you own in exile to create a Saga with their effects as chapters in any order.)
+This spell deals 3 damage to any target. Draw a card.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/THK-files/img/117.png" num="113">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery — Chronicle</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2UR</manacost>
+				<cmc>4</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Fading Footsteps</name>
+			<text>(Exile this as it resolves with a note counter. As a sorcery, pay {4} and remove a note counter from up to three cards you own in exile to create a Saga with their effects as chapters in any order.)
+Put target creature on its owner&apos;s library, second from the top.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/THK-files/img/118.png" num="100">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery — Chronicle</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1WU</manacost>
+				<cmc>3</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Tavita, Tomebound</name>
+			<text>Whenever you cast a noncreature spell, you gain 2 life.
+Whenever one or more counters are put on a Saga you control, you may pay {W}{U}. If you do, return target creature to its owner&apos;s hand.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/THK-files/img/119.png" num="111">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>2WU</manacost>
+				<cmc>4</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Alien THK</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/120.png" num="8">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Alien</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Book THK</name>
+			<text>{1}, {T}, Sacrifice this token: Exile the top card of your library. You may play that card until the end of your next turn.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/121.png" num="12">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact — Book</type>
+				<maintype>Artifact</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Archivist of Fragments</name>
+			<text>Menace
+Whenever this creature attacks, you may sacrifice an Aura or Equipment or remove a +1/+1 counter from a creature you control. If you do, draw a card.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/122.png" num="39">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Advisor</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Fate-Crucible Hermit</name>
+			<text>When this creature enters, choose a protagonist. (Create a legendary Aura token named Destiny attached to target creature you control. Enchanted creature gets +1/+1 and is legendary.)
+{B}, {T}, Sacrifice an enchantment: Put a +1/+1 counter on this creature.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/123.png" num="45">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Warlock</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Inkling THK</name>
+			<text>Flying</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/124.png" num="11">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Inkling</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>URG</colors>
+				<coloridentity>URG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>The Attack of the Little</name>
+			<text>(Exile this as it resolves with a note counter. As a sorcery, pay {4} and remove a note counter from up to three cards you own in exile to create a Saga with their effects as chapters in any order.)
+Create a 1/1 red Goblin creature token.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/125.png" num="61">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery — Chronicle</type>
+				<maintype>Sorcery</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Samurai THK</name>
+			<text>Vigilance</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/126.png" num="5">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Samurai</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Human THK</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/127.png" num="4">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Human</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Spirit THK</name>
+			<text>Flying</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/128.png" num="7">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Elemental THK</name>
+			<text>Flying</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/129.png" num="6">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Elemental</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Goblin THK</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/130.png" num="9">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Goblin</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Beast THK</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/131.png" num="10">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Beast</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Copy THK</name>
+			<text>(This token can be used to represent a token that&apos;s a copy of a permanent.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/132.png" num="2">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token</type>
+				<maintype>Token</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Redemption Arc</name>
+			<text>Enchant creature
+Enchanted creature has indestructible and is goaded. (It attacks each combat if able and attacks a player other than you if able.)
+{1}{W}: Exile enchanted creature.</text>
+			<set rarity="masterpiece" picurl="https://claragemaclara.github.io/sets/THK-files/img/133.png" num="2">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Magus of the Library</name>
+			<text>{T}: Add {C}.
+{T}: Draw a card. Activate only if you have exactly seven cards in hand.</text>
+			<set rarity="masterpiece" picurl="https://claragemaclara.github.io/sets/THK-files/img/134.png" num="4">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>GG</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Animate Library</name>
+			<text>Enchant your library
+Enchanted library is an artifact creature on the battlefield with power and toughness each equal to the number of cards in it. It&apos;s still a library.
+If enchanted library would leave the battlefield, exile this Aura instead.</text>
+			<set rarity="masterpiece" picurl="https://claragemaclara.github.io/sets/THK-files/img/135.png" num="3">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>4UU</manacost>
+				<cmc>6</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>The One Ring</name>
+			<text>Indestructible
+When The One Ring enters, if you cast it, you gain protection from everything until your next turn.
+At the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring.
+{T}: Put a burden counter on The One Ring, then draw a card for each burden counter on The One Ring.</text>
+			<set rarity="masterpiece" picurl="https://claragemaclara.github.io/sets/THK-files/img/136.png" num="5">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Second in Command</name>
+			<text>When this creature enters, choose a protagonist.
+Play with the top card of your library revealed.
+You may cast creature spells that share a creature type with your protagonist from the top of your library. If you cast a spell this way, choose it as a protagonist when it enters.</text>
+			<set rarity="rare" picurl="https://claragemaclara.github.io/sets/THK-files/img/137.png" num="12">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Citizen THK</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/138.png" num="1">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Swamp</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/139.png" num="137">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Swamp</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Plains</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/140.png" num="134">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Plains</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Mountain</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/141.png" num="139">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Mountain</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Island</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/142.png" num="135">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Island</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Forest</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/143.png" num="142">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Forest</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Plains</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/144.png" num="133">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Plains</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Island</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/145.png" num="136">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Island</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Swamp</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/146.png" num="138">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Swamp</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Mountain</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/147.png" num="140">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Mountain</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Forest</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/148.png" num="141">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Forest</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Swiftwater Cliffs</name>
+			<text>This land enters tapped.
+When this land enters, you gain 1 life.
+{T}: Add {U} or {R}.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/149.png" num="129">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>UR</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Thornwood Falls</name>
+			<text>This land enters tapped.
+When this land enters, you gain 1 life.
+{T}: Add {G} or {U}.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/150.png" num="130">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>UG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Scoured Barrens</name>
+			<text>This land enters tapped.
+When this land enters, you gain 1 life.
+{T}: Add {W} or {B}.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/151.png" num="128">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WB</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Rugged Highlands</name>
+			<text>This land enters tapped.
+When this land enters, you gain 1 life.
+{T}: Add {R} or {G}.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/152.png" num="127">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>RG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Jungle Hollow</name>
+			<text>This land enters tapped.
+When this land enters, you gain 1 life.
+{T}: Add {B} or {G}.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/153.png" num="125">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>BG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Dismal Backwater</name>
+			<text>This land enters tapped.
+When this land enters, you gain 1 life.
+{T}: Add {U} or {B}.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/154.png" num="124">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>UB</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Bloodfell Caves</name>
+			<text>This land enters tapped.
+When this land enters, you gain 1 life.
+{T}: Add {B} or {R}.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/155.png" num="122">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>BR</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Blossoming Sands</name>
+			<text>This land enters tapped.
+When this land enters, you gain 1 life.
+{T}: Add {G} or {W}.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/156.png" num="123">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Tranquil Cove</name>
+			<text>This land enters tapped.
+When this land enters, you gain 1 life.
+{T}: Add {W} or {U}.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/THK-files/img/157.png" num="131">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WU</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>D. Cross, The First Sentinel</name>
+			<text>First strike
+D. Cross enters with a shield counter on her. (If it would be dealt damage or destroyed, remove a shield counter from it instead.)
+As long as D. Cross has a shield counter on her, you and other Heroes you control have hexproof.</text>
+			<set rarity="masterpiece" picurl="https://claragemaclara.github.io/sets/THK-files/img/158.png" num="1">THK</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Soldier Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>1WW</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+	</cards>
+</cockatrice_carddatabase>
