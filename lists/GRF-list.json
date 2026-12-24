@@ -1,0 +1,1469 @@
+﻿[
+    {
+        "card_name": "Hadariel of Radiance",
+        "number": 17,
+        "shape": "class",
+        "set": "GRF",
+        "rotated": false,
+        "position": "84"
+    },
+    {
+        "card_name": "UU01 Awestruck Prophet",
+        "number": 35,
+        "shape": "class",
+        "set": "GRF",
+        "rotated": false,
+        "position": "80"
+    },
+    {
+        "card_name": "UB01 Hollow-Rider Desmond",
+        "number": 52,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "83"
+    },
+    {
+        "card_name": "CR01 Blessed Shaman",
+        "number": 53,
+        "shape": "class",
+        "set": "GRF",
+        "rotated": false,
+        "position": "49"
+    },
+    {
+        "card_name": "UG01 Evolved Megafauna",
+        "number": 83,
+        "shape": "class",
+        "set": "GRF",
+        "rotated": false,
+        "position": "81"
+    },
+    {
+        "card_name": "Dr. Elbridge Quill, Historian",
+        "number": 16,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "82"
+    },
+    {
+        "card_name": "UU08",
+        "number": 36,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "34"
+    },
+    {
+        "card_name": "CB01 Chorale Evolver",
+        "number": 37,
+        "shape": "class",
+        "set": "GRF",
+        "rotated": false,
+        "position": "35"
+    },
+    {
+        "card_name": "CR02 Junkyard Scavenger",
+        "number": 54,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "114"
+    },
+    {
+        "card_name": "UG14 Reclamation Directive",
+        "number": 84,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "76"
+    },
+    {
+        "card_name": "UW01 Honored Knight-Captain",
+        "number": 18,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "78"
+    },
+    {
+        "card_name": "CU01 Wraiths of the Blasted",
+        "number": 20,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "20"
+    },
+    {
+        "card_name": "CB02 Scrapling Gunslinger",
+        "number": 38,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "130"
+    },
+    {
+        "card_name": "CR03 Bladeheart Squire",
+        "number": 55,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "50"
+    },
+    {
+        "card_name": "CG01 Atom Prophet",
+        "number": 68,
+        "shape": "class",
+        "set": "GRF",
+        "rotated": false,
+        "position": "63"
+    },
+    {
+        "card_name": "UW02 Reclaiming Machinator",
+        "number": 19,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "6"
+    },
+    {
+        "card_name": "CU02 Blueprint Salvager",
+        "number": 21,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "21"
+    },
+    {
+        "card_name": "CB03 Cartel Surveyor",
+        "number": 39,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "36"
+    },
+    {
+        "card_name": "CR04 Rot Charger",
+        "number": 56,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "51"
+    },
+    {
+        "card_name": "CG02 Redroot Blightseeker",
+        "number": 69,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "64"
+    },
+    {
+        "card_name": "CW01 Wasteland Hawk",
+        "number": 1,
+        "shape": "class",
+        "set": "GRF",
+        "rotated": false,
+        "position": "5"
+    },
+    {
+        "card_name": "CU03 Frostbitten Thaumaturge",
+        "number": 22,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "22"
+    },
+    {
+        "card_name": "CB04 Choir Druid",
+        "number": 40,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "37"
+    },
+    {
+        "card_name": "CR05 Pyre Outgunner",
+        "number": 57,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "52"
+    },
+    {
+        "card_name": "CG03 Resourseful Centaur",
+        "number": 70,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "65"
+    },
+    {
+        "card_name": "CW02 Drifters Companion",
+        "number": 2,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "79"
+    },
+    {
+        "card_name": "CU04 Deep Sea Abomination",
+        "number": 23,
+        "shape": "class",
+        "set": "GRF",
+        "rotated": false,
+        "position": "23"
+    },
+    {
+        "card_name": "CB05 Starlight Flats Monster",
+        "number": 41,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "38"
+    },
+    {
+        "card_name": "CR06 Bladeheart's Beheader",
+        "number": 58,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "53"
+    },
+    {
+        "card_name": "CG04 Seekers of Horizon",
+        "number": 71,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "66"
+    },
+    {
+        "card_name": "CW03 Snow Pathfinder",
+        "number": 3,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "7"
+    },
+    {
+        "card_name": "CU05 Stormborne Fowl",
+        "number": 24,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "24"
+    },
+    {
+        "card_name": "CB06 Hopeless Drifter",
+        "number": 42,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "39"
+    },
+    {
+        "card_name": "CR07 Wasteland Pioneer",
+        "number": 59,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "54"
+    },
+    {
+        "card_name": "CG05 Patient Naturalist",
+        "number": 72,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "67"
+    },
+    {
+        "card_name": "CW04 Armor of the Oldest",
+        "number": 4,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "8"
+    },
+    {
+        "card_name": "CU06 Biofused Abysswalker",
+        "number": 25,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "25"
+    },
+    {
+        "card_name": "CB07 Wandering Spirit",
+        "number": 43,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "40"
+    },
+    {
+        "card_name": "CR08 Aged War Turret",
+        "number": 60,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "55"
+    },
+    {
+        "card_name": "CG06 Sewer Squamate",
+        "number": 73,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "68"
+    },
+    {
+        "card_name": "CW05 Remnant Marcher",
+        "number": 5,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "9"
+    },
+    {
+        "card_name": "CU07 Frigid Surveyors",
+        "number": 26,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "26"
+    },
+    {
+        "card_name": "CB08 Drowned Amalgam",
+        "number": 44,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "41"
+    },
+    {
+        "card_name": "CR09 Frostborn Hulk",
+        "number": 61,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "56"
+    },
+    {
+        "card_name": "CG07 Wayfaring Scout",
+        "number": 74,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "69"
+    },
+    {
+        "card_name": "CW06 Salvage Hunter",
+        "number": 6,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "10"
+    },
+    {
+        "card_name": "CU08 Warden of the Older",
+        "number": 27,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "27"
+    },
+    {
+        "card_name": "CB09 Omen Crow",
+        "number": 45,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "42"
+    },
+    {
+        "card_name": "CR10 Volatile Munition",
+        "number": 62,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "57"
+    },
+    {
+        "card_name": "CG08 Recognition Robot",
+        "number": 75,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "70"
+    },
+    {
+        "card_name": "CW07 Blazing Zealot",
+        "number": 7,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "11"
+    },
+    {
+        "card_name": "CU09 Acquired Resilience",
+        "number": 28,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "28"
+    },
+    {
+        "card_name": "CB10 Withering Frost",
+        "number": 46,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "43"
+    },
+    {
+        "card_name": "CR11 Ancient Shiv",
+        "number": 63,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "58"
+    },
+    {
+        "card_name": "CG09 Creature of Lake Vinlet",
+        "number": 76,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "71"
+    },
+    {
+        "card_name": "CW08 Augmentation Berserker",
+        "number": 8,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "12"
+    },
+    {
+        "card_name": "CU10 Glacial Rebuke",
+        "number": 29,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "29"
+    },
+    {
+        "card_name": "CB11 Might of Faith",
+        "number": 47,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "44"
+    },
+    {
+        "card_name": "CR12 Search for Materials",
+        "number": 64,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "59"
+    },
+    {
+        "card_name": "CG10 Crypt Experiment",
+        "number": 77,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "72"
+    },
+    {
+        "card_name": "CW09 Hollow Pilgrim",
+        "number": 9,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "13"
+    },
+    {
+        "card_name": "CU11 Wastelander's Insight",
+        "number": 30,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "30"
+    },
+    {
+        "card_name": "CB12 Deadly Dispute",
+        "number": 48,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "45"
+    },
+    {
+        "card_name": "CR13 Ash and Iron",
+        "number": 65,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "60"
+    },
+    {
+        "card_name": "CG11 Battle for Resource",
+        "number": 78,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "73"
+    },
+    {
+        "card_name": "CW10 Constructed Warbringer",
+        "number": 10,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "14"
+    },
+    {
+        "card_name": "CU12 Last Dawn's Memory",
+        "number": 31,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "31"
+    },
+    {
+        "card_name": "CB13 Coerce for Information",
+        "number": 49,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "46"
+    },
+    {
+        "card_name": "CR14 Makeshift Flamethrower",
+        "number": 66,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "61"
+    },
+    {
+        "card_name": "CG12 Cold Maul",
+        "number": 79,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "74"
+    },
+    {
+        "card_name": "CW11 Blighted Unicorn",
+        "number": 11,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "15"
+    },
+    {
+        "card_name": "CU13 Encased in the Ice",
+        "number": 32,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "32"
+    },
+    {
+        "card_name": "CB14 Mourning Watch",
+        "number": 50,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "47"
+    },
+    {
+        "card_name": "CR15 Fission Cascade",
+        "number": 67,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "62"
+    },
+    {
+        "card_name": "CG13 Survival Instincts",
+        "number": 80,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "75"
+    },
+    {
+        "card_name": "CW12 Operant Blade",
+        "number": 12,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "16"
+    },
+    {
+        "card_name": "CU14 Chained Down",
+        "number": 33,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "33"
+    },
+    {
+        "card_name": "CB15 Premature Winter",
+        "number": 51,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "48"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CG14 Wander the Resplendent",
+        "number": 81,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "119"
+    },
+    {
+        "card_name": "CW13 Vault Sealed",
+        "number": 13,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "17"
+    },
+    {
+        "card_name": "CU15 End the Travels",
+        "number": 34,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "149"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CG15 Moment of Memory",
+        "number": 82,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "77"
+    },
+    {
+        "card_name": "CW14 Makeshift Rifle",
+        "number": 14,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "18"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CW15 Just Veredict",
+        "number": 15,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "19"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    "a->gold",
+    {
+        "card_name": "UM01 Emma, Who Walks for Ghosts",
+        "number": 88,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "85"
+    },
+    {
+        "card_name": "UM01 Archie, Cartel Whisperer",
+        "number": 86,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "86"
+    },
+    {
+        "card_name": "UM01 Infernal Sky Specter",
+        "number": 90,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "87"
+    },
+    {
+        "card_name": "UM01 That Living Below",
+        "number": 95,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "88"
+    },
+    {
+        "card_name": "UM01 Shepherd of Atom",
+        "number": 94,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "89"
+    },
+    {
+        "card_name": "CM01 Reclaiming Pathfinder",
+        "number": 100,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "101"
+    },
+    {
+        "card_name": "CM01 Repurposed Warbot",
+        "number": 101,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "102"
+    },
+    {
+        "card_name": "CM01 Junktown Cannoneer",
+        "number": 97,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "103"
+    },
+    {
+        "card_name": "CM01 Wallbreaker Brawler",
+        "number": 105,
+        "shape": "class",
+        "set": "GRF",
+        "rotated": false,
+        "position": "104"
+    },
+    {
+        "card_name": "CM01 Overgrowth Forager",
+        "number": 99,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "105"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "UM01 Decay Acolyte",
+        "number": 87,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "90"
+    },
+    {
+        "card_name": "UM01 Merciless Mercenary",
+        "number": 91,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "91"
+    },
+    {
+        "card_name": "UM01 Ramon, Chorale Preacher",
+        "number": 93,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "92"
+    },
+    {
+        "card_name": "UM01 Harper, Fury in Steel",
+        "number": 89,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "93"
+    },
+    {
+        "card_name": "UM01 Radiate Druid",
+        "number": 92,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "94"
+    },
+    {
+        "card_name": "CM01 Mutated Monstrosity",
+        "number": 98,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "106"
+    },
+    {
+        "card_name": "CM01 Scrapfighter Assembly",
+        "number": 103,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "107"
+    },
+    {
+        "card_name": "CM01 Rotborn Creation",
+        "number": 102,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "108"
+    },
+    {
+        "card_name": "CM01 Wastelander's Autocannon",
+        "number": 106,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "109"
+    },
+    {
+        "card_name": "CM01 Underwater Devourer",
+        "number": 104,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "110"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "Vorr, The Reckoning",
+        "number": 96,
+        "shape": "planeswalker",
+        "set": "GRF",
+        "rotated": false,
+        "position": "100"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    "a->colorless",
+    {
+        "card_name": "CA01 Rusted Sentry",
+        "number": 107,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "95"
+    },
+    {
+        "card_name": "CA02 Makeshift Drone",
+        "number": 108,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "96"
+    },
+    {
+        "card_name": "CA03 Awakened Behemoth",
+        "number": 109,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "111"
+    },
+    {
+        "card_name": "CA04 Scrapper Truck",
+        "number": 110,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "112"
+    },
+    {
+        "card_name": "CA05 Scavenged Volesite",
+        "number": 111,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "113"
+    },
+    {
+        "card_name": "CA06 Rusted Compass",
+        "number": 112,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "97"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "Glacial Floodplain",
+        "number": 116,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "121"
+    },
+    {
+        "card_name": "Ice Tunnel",
+        "number": 118,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "124"
+    },
+    {
+        "card_name": "Sulfurous Mine",
+        "number": 121,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "123"
+    },
+    {
+        "card_name": "Highland Forest",
+        "number": 117,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "126"
+    },
+    {
+        "card_name": "Arctic Treeline",
+        "number": 114,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "117"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "Snowfield Sinkhole",
+        "number": 120,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "122"
+    },
+    {
+        "card_name": "Volatile Fjord",
+        "number": 123,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "125"
+    },
+    {
+        "card_name": "Woodland Chasm",
+        "number": 124,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "127"
+    },
+    {
+        "card_name": "Alpine Meadow",
+        "number": 113,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "120"
+    },
+    {
+        "card_name": "Rimewood Falls",
+        "number": 119,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "118"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "UX02",
+        "number": 122,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "99"
+    },
+    {
+        "card_name": "Devastated Battlefront",
+        "number": 115,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "98"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "Plains",
+        "number": 125,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "0"
+    },
+    {
+        "card_name": "Island",
+        "number": 127,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "1"
+    },
+    {
+        "card_name": "Swamp",
+        "number": 129,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "2"
+    },
+    {
+        "card_name": "Mountain",
+        "number": 131,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "3"
+    },
+    {
+        "card_name": "Forest",
+        "number": 133,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "4"
+    },
+    {
+        "card_name": "Plains",
+        "number": 126,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "151"
+    },
+    {
+        "card_name": "Island",
+        "number": 128,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "152"
+    },
+    {
+        "card_name": "Swamp",
+        "number": 130,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "153"
+    },
+    {
+        "card_name": "Mountain",
+        "number": 132,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "154"
+    },
+    {
+        "card_name": "Forest",
+        "number": 134,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "155"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    "a->token",
+    {
+        "card_name": "The Wasteland",
+        "number": 1,
+        "shape": "token",
+        "set": "GRF",
+        "rotated": false,
+        "position": "115"
+    },
+    {
+        "card_name": "Clue",
+        "number": 7,
+        "shape": "token",
+        "set": "GRF",
+        "rotated": false,
+        "position": "144"
+    },
+    {
+        "card_name": "Equipment",
+        "number": 8,
+        "shape": "token",
+        "set": "GRF",
+        "rotated": false,
+        "position": "148"
+    },
+    {
+        "card_name": "Robot",
+        "number": 9,
+        "shape": "token",
+        "set": "GRF",
+        "rotated": false,
+        "position": "116"
+    },
+    {
+        "card_name": "Treasure",
+        "number": 10,
+        "shape": "token",
+        "set": "GRF",
+        "rotated": false,
+        "position": "143"
+    },
+    {
+        "card_name": "Snow-Covered Wastes",
+        "number": 11,
+        "shape": "token",
+        "set": "GRF",
+        "rotated": false,
+        "position": "129"
+    },
+    {
+        "card_name": "Human Soldier",
+        "number": 2,
+        "shape": "token",
+        "set": "GRF",
+        "rotated": false,
+        "position": "146"
+    },
+    {
+        "card_name": "Knight",
+        "number": 3,
+        "shape": "token",
+        "set": "GRF",
+        "rotated": false,
+        "position": "145"
+    },
+    {
+        "card_name": "Spirit",
+        "number": 4,
+        "shape": "token",
+        "set": "GRF",
+        "rotated": false,
+        "position": "156"
+    },
+    {
+        "card_name": "Scout",
+        "number": 5,
+        "shape": "token",
+        "set": "GRF",
+        "rotated": false,
+        "position": "150"
+    },
+    {
+        "card_name": "Fungus",
+        "number": 6,
+        "shape": "token",
+        "set": "GRF",
+        "rotated": false,
+        "position": "147"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    "a->masterpiece",
+    {
+        "card_name": "Wasteland",
+        "number": 10,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "135"
+    },
+    {
+        "card_name": "Envoy of the Ancestors",
+        "number": 1,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "138"
+    },
+    {
+        "card_name": "Pre-War Formalwear",
+        "number": 2,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "141"
+    },
+    {
+        "card_name": "Radstorm",
+        "number": 3,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "140"
+    },
+    {
+        "card_name": "Nuclear Fallout",
+        "number": 4,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "137"
+    },
+    {
+        "card_name": "Wasteland Raiders",
+        "number": 5,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "142"
+    },
+    {
+        "card_name": "Wild Wasteland",
+        "number": 6,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "134"
+    },
+    {
+        "card_name": "Cathedral Acolyte",
+        "number": 7,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "133"
+    },
+    {
+        "card_name": "Winter's Grasp",
+        "number": 8,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "136"
+    },
+    {
+        "card_name": "Blizzard Specter",
+        "number": 9,
+        "shape": "normal",
+        "set": "GRF",
+        "rotated": false,
+        "position": "139"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    }
+]

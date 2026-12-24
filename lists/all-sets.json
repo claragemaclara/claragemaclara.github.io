@@ -1,6 +1,11 @@
 ﻿{
     "sets": [
         {
+            "set_code": "GRF",
+            "set_name": "Grieford Resplendent",
+            "formats": ""
+        },
+        {
             "set_code": "IPNR",
             "set_name": "Iapeonara: Sound of Revolution",
             "formats": ""

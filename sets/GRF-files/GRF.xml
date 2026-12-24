@@ -1,0 +1,2751 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<cockatrice_carddatabase version='4'>
+	<sets>
+		<set>
+			<name>GRF</name>
+			<longname>Grieford Resplendent</longname>
+			<settype>Custom</settype>
+			<releasedate>2026-12-24</releasedate>
+		</set>
+	</sets>
+	<cards>
+		<card>
+			<name>Plains</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/0.png" num="125">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Plains</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Island</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/1.png" num="127">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Island</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Swamp</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/2.png" num="129">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Swamp</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Mountain</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/3.png" num="131">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Mountain</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Forest</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/4.png" num="133">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Forest</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>CW01 Wasteland Hawk</name>
+			<text>Metamorphose (Activate each ability once to gain that type and a +1/+1 counter)
+Flying
+{3}{W}: Mutant
+When this creature becomes a Mutant, create a tapped 1/1 colorless Robot artifact creature token.
+{4}{W}{W}: Horror
+First strike
+
+---</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/5.png" num="1">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Bird</type>
+				<maintype>Creature</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>UW02 Reclaiming Machinator</name>
+			<text>When this creature enters, traverse the wasteland. (Move one step further. Whenever one or more creatures you control deal unblocked combat damage, move again.)
+As long as you control three or more artifacts, this creature gets +2/+0.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/GRF-files/img/6.png" num="19">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Artificer</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CW03 Snow Pathfinder</name>
+			<text>Vigilance
+This creature has lifelink as long as you control a snow land.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/7.png" num="3">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Creature — Human Ranger</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CW04 Armor of the Oldest</name>
+			<text>When this equipment enters, create a 2/2 white Knight creature token.
+Equipped creature gets +1/+1 and has vigilance.
+Equip {3} ({3}: Attach to target creature you control. Equip only as a sorcery.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/8.png" num="4">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>CW05 Remnant Marcher</name>
+			<text>During your turn, this creature and creatures you control with counters on them have first strike.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/9.png" num="5">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CW06 Salvage Hunter</name>
+			<text>This creature has first strike during your turn.
+Scavenge {3}{W} ({3}{W}, Exile this card from your graveyard: Put a number of +1/+1 counters equal to this card&apos;s power on target creature. Scavenge only as a sorcery.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/10.png" num="6">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Cat</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CW07 Blazing Zealot</name>
+			<text>Vigilance
+This creature gets +1/+1 as long as it&apos;s equipped.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/11.png" num="7">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Knight</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CW08 Augmentation Berserker</name>
+			<text>{T}, Tap a untapped artifact and/or creature you control: Put a +1/+1 counter on this creature. Activate only as a sorcery.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/12.png" num="8">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Berserker</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CW09 Hollow Pilgrim</name>
+			<text>When this creature enters, traverse the wasteland (Move one step further. Whenever one or more creatures you control deal unblocked combat damage, move again.)
+Scavenge {4}{W} ({4}{W}, Exile this card from your graveyard: Put a number of +1/+1 counters equal to this card&apos;s power on target creature. Scavenge only as a sorcery.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/13.png" num="9">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Druid</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CW10 Constructed Warbringer</name>
+			<text>Affinity for artifacts (This spell costs {1} less to cast for each artifact you control.)
+Ward {2} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/14.png" num="10">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Robot</type>
+				<maintype>Creature</maintype>
+				<manacost>6W</manacost>
+				<cmc>7</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CW11 Blighted Unicorn</name>
+			<text>When this creature enters, distribute three +1/+1 counters among up to three other target creatures you control.
+Plains or snow landcycling {3} ({3}, Discard this card: Search your library for a Plains or a snow land card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/15.png" num="11">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Creature — Unicorn</type>
+				<maintype>Creature</maintype>
+				<manacost>5W</manacost>
+				<cmc>6</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CW12 Operant Blade</name>
+			<text>Flash
+When this Equipment enters, you may attach it to target creature you control.
+Equipped creature gets +1/+1 and has first strike.
+Equip {2} ({2}: Attach to target creature you control. Equip only as a sorcery.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/16.png" num="12">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>CW13 Vault Sealed</name>
+			<text>Resplendent — When this enchantment enters, exile target creature an opponent controls until this enchantment leaves the battlefield. Then if you spent three or more colors of mana this turn, you gain 2 life.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/17.png" num="13">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>CW14 Makeshift Rifle</name>
+			<text>Equipped creature gets +1/+1 and has reach.
+Equip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/18.png" num="14">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>CW15 Just Veredict</name>
+			<text>Destroy target artifact or creature with power 4 or greater. Target creature you control gains vigilance until end of turn.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/19.png" num="15">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CU01 Wraiths of the Blasted</name>
+			<text>Flying, vigilance
+{T}: Add {U}. Spend this mana only to cast spells with a noncreature type. (You can use this to cast artifact and enchantment creatures.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/20.png" num="20">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CU02 Blueprint Salvager</name>
+			<text>When this creature enters, mill three cards. You may put a noncreature, nonland card from among the cards milled this way into your hand. If you don&apos;t, put a +1/+1 counter on this creature. (To mill three cards, put the top three cards of your library into your graveyard.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/21.png" num="21">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Artificer Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>0/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CU03 Frostbitten Thaumaturge</name>
+			<text>Flying
+Instant and sorcery spells you cast cost {1} less to cast.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/22.png" num="22">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Zombie Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CU04 Deep Sea Abomination</name>
+			<text>Metamorphose (Activate each ability once to gain that type and a +1/+1 counter)
+{2}{U}: Mutant
+When this becomes a Mutant, tap target creature and put a stun counter on it. (If a permanent with a stun counter would become untapped, remove one from it instead.)
+{3}{U}: Horror
+Flying
+
+---
+Vigilance</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/23.png" num="23">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CU05 Stormborne Fowl</name>
+			<text>Flying
+When this creature enters, traverse the wasteland. (Move one step further. Whenever one or more creatures you control deal unblocked combat damage, move again.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/24.png" num="24">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Bird Elemental</type>
+				<maintype>Creature</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CU06 Biofused Abysswalker</name>
+			<text>Vigilance
+Resplendent — When this creature enters, if you spent three or more colors of mana this turn, put a +1/+1 counter on this creature and draw a card.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/25.png" num="25">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Octopus Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CU07 Frigid Surveyors</name>
+			<text>When this creature enters, create two 1/1 colorless Robot creature tokens.
+Island or snow landcycling {3} ({3}, Discard this card: Search your library for an Island or a snow land card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/26.png" num="26">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Creature — Human Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>4U</manacost>
+				<cmc>5</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CU08 Warden of the Older</name>
+			<text>When this creature enters, tap target artifact or creature an opponent controls and put a stun counter on it. (If a permanent with a stun counter would become untapped, remove one from it instead.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/27.png" num="27">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Robot</type>
+				<maintype>Creature</maintype>
+				<manacost>5U</manacost>
+				<cmc>6</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>5/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CU09 Acquired Resilience</name>
+			<text>Target creature you control gains hexproof until end of turn. Put a +1/+1 counter on it.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/28.png" num="28">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CU10 Glacial Rebuke</name>
+			<text>Counter target spell unless its controller pays {X}, where X is 1 plus the number of snow lands you control.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/29.png" num="29">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CU11 Wastelander&apos;s Insight</name>
+			<text>Traverse the wasteland (Move one step further. Whenever one or more creatures you control deal unblocked combat damage, move again.)
+Draw a card.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/30.png" num="30">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CU12 Last Dawn&apos;s Memory</name>
+			<text>Draw two cards.
+Retrieve (Then if you cast this from your hand, exile it. Create a D{2} Conflict battle an opponent protects. When it&apos;s defeated, cast this without paying its mana cost.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/31.png" num="31">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CU13 Encased in the Ice</name>
+			<text>Flash
+Enchant creature
+Enchanted creature loses all abilities and is a blue Wall snow creature with base power and toughness 0/3 and defender.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/32.png" num="32">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>CU14 Chained Down</name>
+			<text>Tap up to one target creature and put three stun counter on it.
+Retrieve (Then if you cast this from your hand, exile it. Create a D{2} Conflict battle an opponent protects. When it&apos;s defeated, cast this without paying its mana cost.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/33.png" num="33">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>UU08</name>
+			<text>Resplendent — Choose one. If you spent three or more colors of mana this turn, choose one or more instead —
+• Counter target spell.
+• Draw two cards, then discard a card.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/GRF-files/img/34.png" num="36">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2UU</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CB01 Chorale Evolver</name>
+			<text>Metamorphose (Activate each ability once to gain that type and a +1/+1 counter)
+Lifelink
+{2}{B}: Mutant
+When this creature becomes a Mutant, create a 1/1 black Fungus creature token with &quot;This creature can&apos;t block.&quot;
+{3}{B}{B}: Horror
+Menace
+
+---</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/35.png" num="37">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Rat Druid</type>
+				<maintype>Creature</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CB03 Cartel Surveyor</name>
+			<text>Menace
+Whenever this creature attacks, if you haven&apos;t completed the wasteland before this game, traverse the wasteland. (Move one step further. Whenever one or more creatures you control deal unblocked combat damage, move again.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/36.png" num="39">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elf Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CB04 Choir Druid</name>
+			<text>Deathtouch
+When this creature enters, surveil 2. (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/37.png" num="40">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Orc Druid</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CB05 Starlight Flats Monster</name>
+			<text>When this creature dies, each opponent loses 2 life and you gain 2 life.
+Scavenge {3}{B} ({3}{B}, Exile this card from your graveyard: Put a number of +1/+1 counters equal to this card&apos;s power on target creature. Scavenge only as a sorcery.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/38.png" num="41">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CB06 Hopeless Drifter</name>
+			<text>Deathtouch
+Whenever this creature attacks or dies, you may mill two cards. (Put the top two cards of your library into your graveyard.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/39.png" num="42">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CB07 Wandering Spirit</name>
+			<text>When this creature enters, or this card is exiled from your graveyard, create a Treasure token.
+Scavenge {3}{B} ({3}{B}, Exile this card from your graveyard: Put a number of +1/+1 counters equal to this card&apos;s power on target creature. Scavenge only as a sorcery.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/40.png" num="43">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>4B</manacost>
+				<cmc>5</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CB08 Drowned Amalgam</name>
+			<text>When this creature enters, traverse the wasteland. (Move one step further. Whenever one or more creatures you control deal unblocked combat damage, move again.)
+Swamp or snow landcycling {3} ({3}, Discard this card: Search your library for a Swamp or a snow land card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/41.png" num="44">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Creature — Zombie Weird</type>
+				<maintype>Creature</maintype>
+				<manacost>5B</manacost>
+				<cmc>6</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>5/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CB09 Omen Crow</name>
+			<text>Flying
+Scavenge {4}{B} ({4}{B}, Exile this card from your graveyard: Put a number of +1/+1 counters equal to this card&apos;s power on target creature. Scavenge only as a sorcery.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/42.png" num="45">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Bird</type>
+				<maintype>Creature</maintype>
+				<manacost>6B</manacost>
+				<cmc>7</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CB10 Withering Frost</name>
+			<text>Target creature gets -2/-2 until end of turn. It gets an additional -1/-1 until end of turn for each nonbasic snow land you control.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/43.png" num="46">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CB11 Might of Faith</name>
+			<text>Resplendent — Target creature you control gets +2/+0 until end of turn. If you spent three or more colors of mana this turn, instead put two +1/+1 counters on it. It gains deathtouch until end of turn.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/44.png" num="47">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CB12 Deadly Dispute</name>
+			<text>As an additional cost to cast this spell, sacrifice an artifact or creature.
+Draw two cards and create a Treasure token. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Add one mana of any color.&quot;)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/45.png" num="48">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CB13 Coerce for Information</name>
+			<text>Target opponent reveals their hand. You choose a nonland card from it. That player discards that card.
+Retrieve (Then if you cast this from your hand, exile it. Create a D{2} Conflict battle an opponent protects. When it&apos;s defeated, cast this without paying its mana cost.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/46.png" num="49">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CB14 Mourning Watch</name>
+			<text>Destroy target creature. Surveil 2 (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/47.png" num="50">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2BB</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CB15 Premature Winter</name>
+			<text>Exile target creature. Traverse the wasteland. (Move one step further. Whenever one or more creatures you control deal unblocked combat damage, move again.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/48.png" num="51">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>4B</manacost>
+				<cmc>5</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CR01 Blessed Shaman</name>
+			<text>Metamorphose (Activate each ability once to gain that type and a +1/+1 counter)
+Haste
+{2}{R}: Mutant
+When this creature becomes a Mutant, you may discard a card. If you do, draw a card.
+{3}{R}: Horror
+Menace
+
+---</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/49.png" num="53">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Goblin Shaman</type>
+				<maintype>Creature</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CR03 Bladeheart Squire</name>
+			<text>Ward—Pay 2 life (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays 2 life.)
+As long as its equipped, this creature has menace.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/50.png" num="55">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Knight</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CR04 Rot Charger</name>
+			<text>This creature gets +2/+0 as long as you control a Mutant. If you control a Horror, it gets +4/+0 instead.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/51.png" num="56">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Zombie Knight</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CR05 Pyre Outgunner</name>
+			<text>When this creature enters, you may sacrifice another artifact or creature. When you do, this creature deals 2 damage to any target.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/52.png" num="57">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CR06 Bladeheart&apos;s Beheader</name>
+			<text>When this equipment enters, create a 2/2 white Knight creature token and attach this to it.
+Equipped creature gets +2/+0.
+Equip {3}</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/53.png" num="58">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>CR07 Wasteland Pioneer</name>
+			<text>When this creature enters, choose one —
+• Create two tapped 1/1 colorless Robot creature tokens.
+• Create two tapped Treasure tokens. (They&apos;re artifacts with &quot;{T}, Sacrifice this token: Add one mana of any color.&quot;)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/54.png" num="59">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CR08 Aged War Turret</name>
+			<text>Reach
+{T}, Sacrifice an artifact or creature: This creature deals 2 damage to target player or battle.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/55.png" num="60">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Robot</type>
+				<maintype>Creature</maintype>
+				<manacost>4R</manacost>
+				<cmc>5</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CR09 Frostborn Hulk</name>
+			<text>Menace (This creature can&apos;t be blocked except by two or more creatures.)
+Mountain or snow landcycling {3} ({3}, Discard this card: Search your library for a Mountain or a snow land card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/56.png" num="61">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Creature — Zombie</type>
+				<maintype>Creature</maintype>
+				<manacost>5R</manacost>
+				<cmc>6</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>5/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CR10 Volatile Munition</name>
+			<text>Volatile Munition deals 2 damage to target creature or player.
+Retrieve (Then if you cast this from your hand, exile it. Create a D{2} Conflict battle an opponent protects. When it&apos;s defeated, cast this without paying its mana cost.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/57.png" num="62">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CR11 Ancient Shiv</name>
+			<text>Flash
+When this Equipment enters, attach it to target creature you control.
+Equipped creature gets +2/+0.
+Equip {3} ({3}: Attach to target creature you control. Equip only as a sorcery.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/58.png" num="63">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>CR12 Search for Materials</name>
+			<text>Discard a card, then draw a card.
+Retrieve (Then if you cast this from your hand, exile it. Create a D{2} Conflict battle an opponent protects. When it&apos;s defeated, cast this without paying its mana cost.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/59.png" num="64">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CR13 Ash and Iron</name>
+			<text>Choose one —
+• Destroy target artifact
+• This spell deals 4 damage to target tapped creature.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/60.png" num="65">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CR14 Makeshift Flamethrower</name>
+			<text>Equipped creature gets +2/+0 and &quot;Whenever this creature attacks, you may pay {2} and sacrifice Makeshift Flamethrower. If you do, it deals 4 damage to target creature.&quot;
+Equip {1}{R} ({1}{R}: Attach to target creature you control. Equip only as a sorcery.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/61.png" num="66">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>CR15 Fission Cascade</name>
+			<text>Fission Cascade deals 6 damage to target creature.
+Resplendent — If you spend three or more colors of mana this turn. Fission Cascade deals 3 damage to that creature&apos;s controller.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/62.png" num="67">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>4R</manacost>
+				<cmc>5</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CG01 Atom Prophet</name>
+			<text>Metamorphose (Activate each ability once to gain that type and a +1/+1 counter)
+{T}: Add {G}.
+{4}{G}: Mutant
+When this creature becomes a Mutant, create a tapped 1/1 colorless Robot artifact creature token.
+{5}{G}: Horror
+Vigilance
+
+---</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/63.png" num="68">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Shaman</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CG02 Redroot Blightseeker</name>
+			<text>Trample
+When this creature enters, if you control a Mutant, put a +1/+1 counter on this creature. Then if you control a Horror, put another one on this creature.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/64.png" num="69">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Rat Berserker</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CG03 Resourseful Centaur</name>
+			<text>{3}: Put a +1/+1 counter on this creature. Activate only as a sorcery.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/65.png" num="70">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Centaur Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CG04 Seekers of Horizon</name>
+			<text>Trample
+Resplendent — When Seekers of Horizon enters, if you spent three or more colors of mana this turn, search your library for a basic or snow land card, put it onto the battlefield tapped, then shuffle.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/66.png" num="71">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Creature — Elf Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CG05 Patient Naturalist</name>
+			<text>When this creature enters, mill three cards. Put a land card from among the milled cards into your hand. If you can&apos;t, create a Treasure token. (To mill three cards, put the top three cards of your library into your graveyard.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/67.png" num="72">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CG06 Sewer Squamate</name>
+			<text>Trample
+Scavenge {4}{G}{G} ({4}{G}{G}, Exile this card from your graveyard: Put a number of +1/+1 counters equal to this card&apos;s power on target creature. Scavenge only as a sorcery.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/68.png" num="73">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Lizard Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>3G</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CG07 Wayfaring Scout</name>
+			<text>Vigilance
+When this creature enters, traverse the wasteland. (Move one step further. Whenever one or more creatures you control deal unblocked combat damage, move again.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/69.png" num="74">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>3G</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CG08 Recognition Robot</name>
+			<text>Trample
+Resplendent — When this creature enters, if you spent at least three colors of mana this turn, put two +1/+1 counters on it.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/70.png" num="75">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Robot</type>
+				<maintype>Creature</maintype>
+				<manacost>4G</manacost>
+				<cmc>5</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CG09 Creature of Lake Vinlet</name>
+			<text>Reach
+When this creature gets +3/+3 as long as there&apos;s four or more permanent cards in your graveyard.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/71.png" num="76">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Wurm</type>
+				<maintype>Creature</maintype>
+				<manacost>5G</manacost>
+				<cmc>6</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CG10 Crypt Experiment</name>
+			<text>Trample
+Forest or snow landcycling {3} ({3}, Discard this card: Search your library for a Forest or a snow land card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/72.png" num="77">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Creature — Troll Zombie</type>
+				<maintype>Creature</maintype>
+				<manacost>6G</manacost>
+				<cmc>7</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>7/7</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CG11 Battle for Resource</name>
+			<text>Target creature you control fights target creature you don&apos;t control. If a creature dies this way, create a Treasure token. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Add one mana of any color.&quot;)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/73.png" num="78">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CG12 Cold Maul</name>
+			<text>Target creature you control gets +X/+0 until end of turn, where X is the number of nonbasic snow lands you control plus one. It deals damage equal to its power to target creature you don&apos;t control.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/74.png" num="79">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CG13 Survival Instincts</name>
+			<text>Target creature gets +2/+2 until end of turn. If you control a Mutant, it gets an additional +2/+2. If you control a Horror, it also gains trample until end of turn.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/75.png" num="80">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>UG14 Reclamation Directive</name>
+			<text>Search your library for up to two basic land cards and/or snow land cards, put them onto the battlefield tapped, then shuffle.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/GRF-files/img/76.png" num="84">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3G</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CG15 Moment of Memory</name>
+			<text>Mill three cards, then return a land card or creature card from your graveyard to your hand. If you can&apos;t, draw a card. (To mill three cards, put the top three cards of your library into your graveyard.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/77.png" num="82">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>UW01 Honored Knight-Captain</name>
+			<text>When this creature enters, create a 1/1 white Human Soldier creature token.
+{4}{W}{W}, Sacrifice this creature: Search your library for an Equipment card, put it onto the battlefield, then shuffle.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/GRF-files/img/78.png" num="18">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Advisor Knight</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CW02 Drifters Companion</name>
+			<text>When this creature enters, tap target artifact or creature an opponent controls. If you control an artifact, put a stun counter on it. (If a permanent with a stun counter would become untapped, remove one from it instead.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/79.png" num="2">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Wolf</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>UU01 Awestruck Prophet</name>
+			<text>Metamorphose (Activate each ability once to gain that type and a +1/+1 counter)
+When this creature enters, draw a card.
+{1}{U}: Mutant
+Flying
+{3}{U}: Horror
+Whenever this creature deals combat damage to a player or a battle, draw a card.
+
+---</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/GRF-files/img/80.png" num="35">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>UG01 Evolved Megafauna</name>
+			<text>Metamorphose (Activate each ability once to gain that type and a +1/+1 counter)
+Defender
+When this creature enters, you gain 2 life.
+{1}{G}: Mutant
+This creature can attack as though it didn&apos;t have defender
+{2}{G}{G}: Horror
+Trample, vigilance
+
+---</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/GRF-files/img/81.png" num="83">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Plant</type>
+				<maintype>Creature</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dr. Elbridge Quill, Historian</name>
+			<text>Whenever an opponent draws their second card each turn, create a Clue token. (It&apos;s an artifact with &quot;{2}, Sacrifice this Token: Draw a card.)
+At the beginning of your end step, if you control three or more artifacts, tap target creature and put a stun counter on it.</text>
+			<set rarity="rare" picurl="https://claragemaclara.github.io/sets/GRF-files/img/82.png" num="16">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Advisor</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>UB01 Hollow-Rider Desmond</name>
+			<text>Menace
+Whenever Desmond deals combat damage to a player or battle, you may sacrifice another creature or nontoken artifact. If you do, create a Treasure token and draw a card. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Add one mana of any color.&quot;)</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/GRF-files/img/83.png" num="52">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Zombie Knight</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Hadariel of Radiance</name>
+			<text>Metamorphose (Activate each ability once to gain that type and a +1/+1 counter)
+Flying
+Whenever Hadariel attacks, create a 1/1 white Spirit creature token with flying tapped and attacking.
+{4}{W}: Mutant
+Creatures tokens you control enter with a +1/+1 counter.
+{5}{W}{W}: Horror
+If you would create one or more tokens, create four times that many tokens instead.
+
+---</text>
+			<set rarity="mythic" picurl="https://claragemaclara.github.io/sets/GRF-files/img/84.png" num="17">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Angel</type>
+				<maintype>Creature</maintype>
+				<manacost>2WW</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>UM01 Emma, Who Walks for Ghosts</name>
+			<text>When Emma enters, traverse the wasteland. (Move one step further. Whenever one or more creatures you control deal unblocked combat damage, move again.)
+At the beginning of your end step, if you control three or more artifacts, draw a card.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/GRF-files/img/85.png" num="88">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>WU</manacost>
+				<cmc>2</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>UM01 Archie, Cartel Whisperer</name>
+			<text>Menace
+Region abilities of The Wasteland trigger twice.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/GRF-files/img/86.png" num="86">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Rat Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>1UB</manacost>
+				<cmc>3</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>UM01 Infernal Sky Specter</name>
+			<text>Flying
+{2}, Sacrifice an artifact or creature you control: Exile the top card of your library. You may cast that card on any turn a creature or nontoken artifact you control left the battlefield.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/GRF-files/img/87.png" num="90">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Skeleton Bird</type>
+				<maintype>Creature</maintype>
+				<manacost>1BR</manacost>
+				<cmc>3</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>UM01 That Living Below</name>
+			<text>{T}: Add {R} or {G}.
+At the beginning of combat on your turn, if control a Horror, That Living Below becomes a 4/4 Mutant Horror in addition to its other types until end of turn.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/GRF-files/img/88.png" num="95">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Elf</type>
+				<maintype>Creature</maintype>
+				<manacost>RG</manacost>
+				<cmc>2</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>UM01 Shepherd of Atom</name>
+			<text>Whenever another creature you control enters, put a +1/+1 counter on it.
+Creatures you control with three or more counters on them have trample.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/GRF-files/img/89.png" num="94">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elf Druid</type>
+				<maintype>Creature</maintype>
+				<manacost>GW</manacost>
+				<cmc>2</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>UM01 Decay Acolyte</name>
+			<text>Vigilance
+Whenever you exile one or more cards from your graveyard, put a +1/+1 counter on this creature. This ability triggers only once each turn.
+Scavenge {2}{W}{B}</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/GRF-files/img/90.png" num="87">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Soldier Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>1WB</manacost>
+				<cmc>3</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>UM01 Merciless Mercenary</name>
+			<text>Menace, vigilance
+Whenever a battle you control is defeated, draw a card.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/GRF-files/img/91.png" num="91">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Mercenary</type>
+				<maintype>Creature</maintype>
+				<manacost>1UR</manacost>
+				<cmc>3</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>UM01 Ramon, Chorale Preacher</name>
+			<text>When Ramon enters, mill two cards. (Put the top two cards of your library into your graveyard.)
+{2}{B}{G}, Sacrifice Ramon: Create a 1/1 black Fungus creature token with &quot;This token can&apos;t block.&quot; for each permanent card in your graveyard.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/GRF-files/img/92.png" num="93">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Orc Druid</type>
+				<maintype>Creature</maintype>
+				<manacost>BG</manacost>
+				<cmc>2</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>UM01 Harper, Fury in Steel</name>
+			<text>When this creature enters, create a colorless Equipment artifact token with &quot;Equipped creature gets +1/+1&quot; and equip {2}
+Whenever an equipment you control enters, you may discard a card. If you do, draw a card.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/GRF-files/img/93.png" num="89">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Berserker</type>
+				<maintype>Creature</maintype>
+				<manacost>2RW</manacost>
+				<cmc>4</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>UM01 Radiate Druid</name>
+			<text>Whenever this creature deals combat damage to a player, create a tapped Treasure token.
+Resplendent — At the beginning of combat on your turn, if three or more colors of mana were spent this turn, put a +1/+1 counter on this creature.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/GRF-files/img/94.png" num="92">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elf Druid</type>
+				<maintype>Creature</maintype>
+				<manacost>1GU</manacost>
+				<cmc>3</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CA01 Rusted Sentry</name>
+			<text>First strike
+When this creature dies, each player draws a card.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/95.png" num="107">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Robot</type>
+				<maintype>Creature</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CA02 Makeshift Drone</name>
+			<text>Flying
+When this creature enters, you may search your library for a basic or snow land card, reveal it, then shuffle and put it on top.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/96.png" num="108">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Artifact Creature — Drone</type>
+				<maintype>Creature</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CA06 Rusted Compass</name>
+			<text>When this artifact enters or leaves the battlefield, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+{1}, {T}, Sacrifice this artifact: Search your library for a basic land or snow land card, put it in your hand, then shuffle.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/97.png" num="112">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Devastated Battlefront</name>
+			<text>When this land enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+{T}: Add {C}
+{1}, {T}: Add one mana of any color.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/98.png" num="115">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>UX02</name>
+			<text></text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/GRF-files/img/99.png" num="122">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Vorr, The Reckoning</name>
+			<text>Whenever a creature you control deals unblocked combat damage, Vorr explores. (Reveal the top card of your library. Put that card into your hand if it&apos;s a land. Otherwise, put a loyalty counter on this planeswalker, then put the card back or put it into your graveyard.)
+[0]: Surveil 1.
+[-4]: Create Xelca, a legendary 4/3 blue and black Demon Salamander creature token with flying.
+[-8]: Return all nonland permanent cards from your graveyard to the battlefield tapped.</text>
+			<set rarity="mythic" picurl="https://claragemaclara.github.io/sets/GRF-files/img/100.png" num="96">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Planeswalker — Vorr</type>
+				<maintype>Planeswalker</maintype>
+				<manacost>BGU</manacost>
+				<cmc>3</cmc>
+				<colors>UBG</colors>
+				<coloridentity>UBG</coloridentity>
+				<loyalty>4</loyalty>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>CM01 Reclaiming Pathfinder</name>
+			<text>Vigilance
+When this creature enters, create a 1/1 colorless Robot artifact creature token.</text>
+			<set rarity="uncommon" picurl="https://claragemaclara.github.io/sets/GRF-files/img/101.png" num="100">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Artificer Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>3W/U</manacost>
+				<cmc>4</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CM01 Repurposed Warbot</name>
+			<text>When this creature enters or leaves the battlefield, traverse the wasteland. (Move one step further. Whenever one or more creatures you control deal unblocked combat damage, move again.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/102.png" num="101">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Robot Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>1U/B</manacost>
+				<cmc>2</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CM01 Junktown Cannoneer</name>
+			<text>Menace (This creature can&apos;t be blocked except by two or more creatures.)
+{2}{BR}, Sacrifice this creature: Draw a card and create a Treasure token. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Add one mana of any color.&quot;)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/103.png" num="97">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Goblin Artificer</type>
+				<maintype>Creature</maintype>
+				<manacost>B/R</manacost>
+				<cmc>1</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CM01 Wallbreaker Brawler</name>
+			<text>Metamorphose (Activate each ability once to gain that type and a +1/+1 counter)
+Haste
+{4}: Mutant 
+When this creature becomes a Mutant, draw a card, then discard a card.
+{5}: Horror 
+ Trample
+
+---</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/104.png" num="105">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>2R/G</manacost>
+				<cmc>3</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CM01 Overgrowth Forager</name>
+			<text>This creature enters with a +1/+1 counter on it for each other nonland permanent you control.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/105.png" num="99">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Rat Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>4G/W</manacost>
+				<cmc>5</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CM01 Mutated Monstrosity</name>
+			<text>Lifelink
+Scavenge {3}{WB} ({3}{WB}, Exile this card from your graveyard: Put a number of +1/+1 counters equal to this card&apos;s power on target creature. Scavenge only as a sorcery.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/106.png" num="98">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Lizard Fish</type>
+				<maintype>Creature</maintype>
+				<manacost>2W/B</manacost>
+				<cmc>3</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CM01 Scrapfighter Assembly</name>
+			<text>Create two 1/1 colorless Robot artifact creature tokens.
+Retrieve (Then if you cast this from your hand, exile it. Create a D{2} Conflict battle an opponent protects. When it&apos;s defeated, cast this without paying its mana cost.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/107.png" num="103">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2U/R</manacost>
+				<cmc>3</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CM01 Rotborn Creation</name>
+			<text>Whenever this creature attacks, you may mill a card. (Put the top card of your library into your graveyard.)
+Scavenge {4}{BG} ({4}{BG}, Exile this card from your graveyard: Put a number of +1/+1 counters equal to this card&apos;s power on target creature. Scavenge only as a sorcery.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/108.png" num="102">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Fungus Zombie</type>
+				<maintype>Creature</maintype>
+				<manacost>3B/G</manacost>
+				<cmc>4</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CM01 Wastelander&apos;s Autocannon</name>
+			<text>Equipped creature gets +2/+1 and has first strike as long as its attacking.
+Equip {3} ({3}: Attach to target creature you control. Equip only as a sorcery.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/109.png" num="106">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>1R/W</manacost>
+				<cmc>2</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>CM01 Underwater Devourer</name>
+			<text>Ward {2} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)
+When this creature enters, draw a card, then discard a card.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/110.png" num="104">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Fish Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>4G/U</manacost>
+				<cmc>5</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CA03 Awakened Behemoth</name>
+			<text>Trample
+When this creature enters, you may sacrifice another artifact. If you do, it gains haste until end of turn.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/111.png" num="109">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Robot</type>
+				<maintype>Creature</maintype>
+				<manacost>5</manacost>
+				<cmc>5</cmc>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CA04 Scrapper Truck</name>
+			<text>{2}, {T}: This Vehicle deals damage equal to its power to target creature you don&apos;t control, then sacrifice it. Activate only if its a creature.
+Crew 2 (Tap any number of creatures you control with total power 2 or more: This Vehicle becomes an artifact creature until end of turn.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/112.png" num="110">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Vehicle</type>
+				<maintype>Artifact</maintype>
+				<manacost>5</manacost>
+				<cmc>5</cmc>
+				<pt>7/5</pt>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>CA05 Scavenged Volesite</name>
+			<text>{T}: Add one mana of any color.
+{4}, {T}: Traverse the wasteland. (Move one step further. Whenever one or more creatures you control deal unblocked combat damage, move again.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/113.png" num="111">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>CR02 Junkyard Scavenger</name>
+			<text>Haste
+When this creature enters, traverse the wasteland. (Move one step further. Whenever one or more creatures you control deal unblocked combat damage, move again.)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/114.png" num="54">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Wasteland GRF</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/115.png" num="1">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type></type>
+				<maintype></maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Robot GRF</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/116.png" num="9">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact Creature — Robot</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Arctic Treeline</name>
+			<text>({T}: Add {G} or {W}.)
+This land enters tapped.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/117.png" num="114">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Land — Forest Plains</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Rimewood Falls</name>
+			<text>({T}: Add {G} or {U}.)
+This land enters tapped.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/118.png" num="119">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Land — Forest Island</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>UG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>CG14 Wander the Resplendent</name>
+			<text>Search your library for a basic or snow land, put it onto the battlefield tapped, then shuffle.
+Resplendent — If you spent three or more colors of mana this turn, create a tapped Treasure token. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Add one mana of any color.&quot;)</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/119.png" num="81">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Alpine Meadow</name>
+			<text>({T}: Add {R} or {W}.)
+This land enters tapped.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/120.png" num="113">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Land — Mountain Plains</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WR</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Glacial Floodplain</name>
+			<text>({T}: Add {W} or {U}.)
+This land enters tapped.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/121.png" num="116">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Land — Plains Island</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WU</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Snowfield Sinkhole</name>
+			<text>({T}: Add {W} or {B}.)
+This land enters tapped.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/122.png" num="120">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Land — Plains Swamp</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WB</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Sulfurous Mine</name>
+			<text>({T}: Add {B} or {R}.)
+This land enters tapped.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/123.png" num="121">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Land — Swamp Mountain</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>BR</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Ice Tunnel</name>
+			<text>({T}: Add {U} or {B}.)
+This land enters tapped.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/124.png" num="118">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Land — Island Swamp</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>UB</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Volatile Fjord</name>
+			<text>({T}: Add {U} or {R}.)
+This land enters tapped.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/125.png" num="123">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Land — Island Mountain</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>UR</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Highland Forest</name>
+			<text>({T}: Add {R} or {G}.)
+This land enters tapped.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/126.png" num="117">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Land — Mountain Forest</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>RG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Woodland Chasm</name>
+			<text>({T}: Add {B} or {G}.)
+This land enters tapped.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/127.png" num="124">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Land — Swamp Forest</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>BG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Final Protocol</name>
+			<text>Destroy all permanents. For each land destroyed this way, its controller creates a tapped Snow-Covered Wastes token. (It&apos;s a basic snow land with {T}: Add {C}.)</text>
+			<set rarity="mythic" picurl="https://claragemaclara.github.io/sets/GRF-files/img/128.png" num="85">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3RRWWB</manacost>
+				<cmc>8</cmc>
+				<colors>WBR</colors>
+				<coloridentity>WBR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Snow-Covered Wastes GRF</name>
+			<text>{T}: Add {C}.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/129.png" num="11">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Basic Snow Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>CB02 Scrapling Gunslinger</name>
+			<text>{B}, Sacrifice another artifact or creature: This creature gets +2/+2 until end of turn. Activate only once each turn.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/130.png" num="38">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Artificer Ranger</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Final Protocol</name>
+			<text>Destroy all permanents. For each land destroyed this way, its controller creates a tapped Snow-Covered Wastes token.</text>
+			<set rarity="mythic" picurl="https://claragemaclara.github.io/sets/GRF-files/img/131.png" num="0">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3RRWWB</manacost>
+				<cmc>8</cmc>
+				<colors>WBR</colors>
+				<coloridentity>WBR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Final Protocol</name>
+			<text>Destroy all permanents. For each land destroyed this way, its controller creates a tapped Snow-Covered Wastes token.</text>
+			<set rarity="mythic" picurl="https://claragemaclara.github.io/sets/GRF-files/img/132.png" num="0">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3RRWWB</manacost>
+				<cmc>8</cmc>
+				<colors>WBR</colors>
+				<coloridentity>WBR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Cathedral Acolyte</name>
+			<text>Each creature you control with a counter on it has ward {1}. (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {1}.)
+{T}: Put a +1/+1 counter on target creature that entered this turn.</text>
+			<set rarity="masterpiece" picurl="https://claragemaclara.github.io/sets/GRF-files/img/133.png" num="7">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Wild Wasteland</name>
+			<text>Skip your draw step.
+At the beginning of your upkeep, exile the top two cards of your library. You may play those cards this turn.</text>
+			<set rarity="masterpiece" picurl="https://claragemaclara.github.io/sets/GRF-files/img/134.png" num="6">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Wasteland</name>
+			<text>{T}: Add {C}.
+{T}, Sacrifice this land: Destroy target nonbasic land.</text>
+			<set rarity="masterpiece" picurl="https://claragemaclara.github.io/sets/GRF-files/img/135.png" num="10">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Winter&apos;s Grasp</name>
+			<text>Destroy target land.</text>
+			<set rarity="masterpiece" picurl="https://claragemaclara.github.io/sets/GRF-files/img/136.png" num="8">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1GG</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Nuclear Fallout</name>
+			<text>Each creature gets twice -X/-X until end of turn. Each player gets X rad counters. (At the beginning of your precombat main phase, if you have any rad counters, mill that many cards. For each nonland card milled this way, you lose 1 life and a rad counter.)</text>
+			<set rarity="masterpiece" picurl="https://claragemaclara.github.io/sets/GRF-files/img/137.png" num="4">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>XBB</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Envoy of the Ancestors</name>
+			<text>Outlast {W} ({W}, {T}: Put a +1/+1 counter on this creature. Outlast only as a sorcery.)
+Modified creatures you control have lifelink. (Equipment, Auras you control, and counters are modifications.)</text>
+			<set rarity="masterpiece" picurl="https://claragemaclara.github.io/sets/GRF-files/img/138.png" num="1">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Blizzard Specter</name>
+			<text>Flying
+Whenever this creature deals combat damage to a player, choose one —
+• That player returns a permanent they control to its owner&apos;s hand.
+• That player discards a card.</text>
+			<set rarity="masterpiece" picurl="https://claragemaclara.github.io/sets/GRF-files/img/139.png" num="9">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Creature — Specter</type>
+				<maintype>Creature</maintype>
+				<manacost>2UB</manacost>
+				<cmc>4</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Radstorm</name>
+			<text>Storm (When you cast this spell, copy it for each spell cast before it this turn.)
+Proliferate (Choose any number of permanents and/or players, then give each another counter of each kind already there.)</text>
+			<set rarity="masterpiece" picurl="https://claragemaclara.github.io/sets/GRF-files/img/140.png" num="3">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Pre-War Formalwear</name>
+			<text>When this Equipment enters, return target creature card with mana value 3 or less from your graveyard to the battlefield and attach this Equipment to it.
+Equipped creature gets +2/+2 and has vigilance.
+Equip {3}</text>
+			<set rarity="masterpiece" picurl="https://claragemaclara.github.io/sets/GRF-files/img/141.png" num="2">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Wasteland Raiders</name>
+			<text>Squad {2} (As an additional cost to cast this spell, you may pay {2} any number of times. When this creature enters, create that many tokens that are copies of it.)
+When this creature enters, each player sacrifices a creature of their choice.</text>
+			<set rarity="masterpiece" picurl="https://claragemaclara.github.io/sets/GRF-files/img/142.png" num="5">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Mercenary</type>
+				<maintype>Creature</maintype>
+				<manacost>2BB</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Treasure GRF</name>
+			<text>{T}, Sacrifice this token: Add one mana of any color.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/143.png" num="10">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact — Treasure</type>
+				<maintype>Artifact</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Clue GRF</name>
+			<text>{2}, Sacrifice this artifact: Draw a card.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/144.png" num="7">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact — Clue</type>
+				<maintype>Artifact</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Knight GRF</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/145.png" num="3">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Knight</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Human Soldier GRF</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/146.png" num="2">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Human Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Fungus GRF</name>
+			<text>This token can&apos;t block.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/147.png" num="6">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Fungus</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Equipment GRF</name>
+			<text>Equipped creature gets +1/+1
+Equip {2}</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/148.png" num="8">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>CU15 End the Travels</name>
+			<text>Resplendent — Choose one. If you spent three or more colors of mana this turn, choose one or more instead —
+• Target artifact or creature&apos;s owner puts it on their choice of the top or bottom of their library.
+• Create a 2/2 blue Scout creature token.</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/149.png" num="34">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Scout GRF</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/150.png" num="5">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Scout</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Plains</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/151.png" num="126">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Plains</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Island</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/152.png" num="128">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Island</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Swamp</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/153.png" num="130">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Swamp</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Mountain</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/154.png" num="132">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Mountain</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Forest</name>
+			<text></text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/155.png" num="134">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Forest</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Spirit GRF</name>
+			<text>Flying</text>
+			<set rarity="common" picurl="https://claragemaclara.github.io/sets/GRF-files/img/156.png" num="4">GRF</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+	</cards>
+</cockatrice_carddatabase>
